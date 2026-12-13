@@ -36,7 +36,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -70,7 +70,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 124+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link" style="color:var(--terra);font-weight:600">Free Travel Guides</a>
   <a href="/links/" class="mobile-link">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -170,7 +170,7 @@
 <section class="block" style="padding-top:20px"><div class="prose">
 
 <h2>The 10-Day Zero-Backtrack Route at a Glance</h2>
-<table class="guide-table">
+<div class="table-scroll"><table class="guide-table">
   <thead><tr><th>Days</th><th>Destination</th><th>How You Get There</th><th>Top Highlights</th></tr></thead>
   <tbody>
     <tr><td><strong>Days 1–2</strong></td><td>Athens (2 nights)</td><td>Fly into ATH</td><td>08:00 Acropolis, Anafiotika, Ancient Agora, Monastiraki rooftop</td></tr>
@@ -179,7 +179,7 @@
     <tr><td><strong>Days 8–10</strong></td><td>Santorini (3 nights)</td><td>Paros → Santorini Ferry (2–3 hrs)</td><td>Fira–Oia cliff hike, Imerovigli sunset, Pyrgos tavernas, Akrotiri → Fly out JTR</td></tr>
     <tr><td>Total</td><td>Athens + 3 Iconic Islands</td><td>3 Easy Ferries · Zero Backtracking</td><td>No wasted return ferry to Athens!</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <div class="look-inside-card" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#faf7f1;border:1.5px solid #e4d8c5;border-left:5px solid var(--terra,#b85d38);border-radius:16px;padding:20px 22px;margin:26px 0;box-shadow:0 8px 24px rgba(12,35,64,0.07)">
   <div style="display:flex;gap:10px;flex-shrink:0">
@@ -293,6 +293,22 @@ document.querySelectorAll('[data-gc-event]').forEach((el) => {
     }
   });
 });
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>

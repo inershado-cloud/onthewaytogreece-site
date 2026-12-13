@@ -39,7 +39,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -73,7 +73,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 124+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link" style="color:var(--terra);font-weight:600">Free Travel Guides</a>
   <a href="/links/" class="mobile-link">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -173,7 +173,7 @@
 <section class="block" style="padding-top:20px"><div class="prose">
 
 <h2>48-Hour Athens Schedule at a Glance (2027)</h2>
-<table class="guide-table">
+<div class="table-scroll"><table class="guide-table">
   <thead><tr><th>Block</th><th>Day 1 — Ancient Icons &amp; Koukaki</th><th>Day 2 — Neighborhoods, Food &amp; Sunset</th></tr></thead>
   <tbody>
     <tr><td><strong>08:00 AM</strong></td><td><strong>Acropolis via South Slope</strong> (pre-booked 08:00 timed slot — beat cruise buses &amp; heat)</td><td>Freddo Espresso &amp; fresh bougatsa at a local bakery in <strong>Psyrri</strong> (€5–7)</td></tr>
@@ -182,7 +182,7 @@
     <tr><td><strong>04:30 PM</strong></td><td>Wander whitewashed <strong>Anafiotika</strong> alleys tucked right beneath the Acropolis rock</td><td><strong>Panathenaic Stadium</strong> &amp; National Garden (or 15-min rest before sunset)</td></tr>
     <tr><td><strong>07:30 PM</strong></td><td>Golden hour walk on <strong>Dionysiou Areopagitou</strong> + rooftop drink with lit Parthenon</td><td>Sunset from <strong>Philopappos Hill</strong> (free!) + dinner in <strong>Pangrati or Psyrri</strong></td></tr>
   </tbody>
-</table>
+</table></div>
 
 <div class="look-inside-card" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#faf7f1;border:1.5px solid #e4d8c5;border-left:5px solid var(--terra,#b85d38);border-radius:16px;padding:20px 22px;margin:26px 0;box-shadow:0 8px 24px rgba(12,35,64,0.07)">
   <div style="display:flex;gap:10px;flex-shrink:0">
@@ -278,6 +278,22 @@ document.querySelectorAll('[data-gc-event]').forEach((el) => {
     }
   });
 });
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>

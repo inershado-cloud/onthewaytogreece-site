@@ -36,7 +36,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -70,7 +70,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 124+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link" style="color:var(--terra);font-weight:600">Free Travel Guides</a>
   <a href="/links/" class="mobile-link">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -171,7 +171,7 @@
 
 <h2>The Honest 7-Day Greece Budget Breakdown (Per Person, EUR)</h2>
 <p>Assuming a classic 7-day route (<strong>2 nights Athens + 2 nights Naxos or Paros + 2 nights Santorini</strong>, excluding international airfare to Athens), here is what travelers actually spend in 2027:</p>
-<table class="guide-table">
+<div class="table-scroll"><table class="guide-table">
   <thead><tr><th>Category</th><th>Smart Budget</th><th>Mid-Range Comfort</th><th>Boutique Splurge</th></tr></thead>
   <tbody>
     <tr><td><strong>Accommodation (6 nights, shared room pp)</strong></td><td>€330 – €450</td><td>€540 – €840</td><td>€1,150 – €1,800</td></tr>
@@ -181,7 +181,7 @@
     <tr><td><strong>Acropolis, Museums &amp; Boat Tour</strong></td><td>€55 – €85</td><td>€90 – €125</td><td>€180 – €260</td></tr>
     <tr><td>Realistic 7-Day Total (Per Person)</td><td>€690 – €950</td><td>€1,080 – €1,580</td><td>€2,130 – €3,210</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <div class="look-inside-card" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#faf7f1;border:1.5px solid #e4d8c5;border-left:5px solid var(--terra,#b85d38);border-radius:16px;padding:20px 22px;margin:26px 0;box-shadow:0 8px 24px rgba(12,35,64,0.07)">
   <div style="display:flex;gap:10px;flex-shrink:0">
@@ -294,6 +294,22 @@ document.querySelectorAll('[data-gc-event]').forEach((el) => {
     }
   });
 });
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>

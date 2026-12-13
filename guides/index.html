@@ -25,7 +25,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -37,7 +37,7 @@
       </a>
       <nav class="links">
         <a href="/#planners">Highlights</a>
-        <a href="/planners/">By Region (110+)</a>
+        <a href="/planners/">By Region (124+)</a>
         <a href="/guides/" class="active">Travel Guides</a>
         <a href="/links/">Links Hub</a>
         <a href="/#how">How It Works</a>
@@ -59,7 +59,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 110+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link" style="color:var(--terra);font-weight:600">Free Travel Guides</a>
   <a href="/links/" class="mobile-link">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -153,40 +153,34 @@
 </div>
 
 <main class="wrap">
-  <!-- Featured Lead Magnet Banner -->
+  <!-- Featured Free Resource Banner (Instant 1-Click Download) -->
   <div class="lead-magnet-guides-section">
     <div class="lead-magnet-box lead-magnet-guides reveal active">
       <div class="lead-magnet-info">
-        <span class="lead-magnet-badge">🎁 Free Athens Insider Resource</span>
-        <h2 class="lead-magnet-title">Free Greek Island Packing Checklist &amp; Ferry Guide</h2>
-        <p class="lead-magnet-desc">Avoid heavy luggage on steep caldera steps and skip hidden ferry luggage fees. Get our printable PDF packing checklist, cobblestone footwear guide, meltemi wind essentials, and Athens ferry booking tips.</p>
+        <span class="lead-magnet-badge">🎁 Free Athens Insider Resource · No Email Needed</span>
+        <h2 class="lead-magnet-title">Free 1-Page Greece 2027 Cheat Sheet PDF &amp; Packing Guide</h2>
+        <p class="lead-magnet-desc">Zero-backtrack 10-day route, real Euro budget table, Blue Star vs. SeaJets ferry rules, cobblestone carry-on checklist, and 5 tourist traps locals skip.</p>
       </div>
-      <div class="lead-magnet-action">
-        <div id="leadMagnetFormWrapGuides">
-          <form class="lead-magnet-form" id="leadMagnetFormGuides">
-            <input type="email" id="leadEmailGuides" class="lead-magnet-input" required placeholder="Enter your email address" aria-label="Email address">
-            <button type="submit" class="lead-magnet-btn">Get Free Guide ↓</button>
-          </form>
-          <p class="lead-magnet-fineprint">🔒 100% free printable checklist. No spam, ever. Unsubscribe anytime.</p>
-        </div>
-        <div class="lead-magnet-success" id="leadSuccessBoxGuides">
-          <b>🎉 You're all set!</b>
-          <p style="margin:6px 0 12px;font-size:13.5px">Your Free 1-Page Greece 2027 Cheat Sheet (PDF) &amp; Packing Guide are ready:</p>
-          <a href="/assets/Greece_2027_Free_Cheat_Sheet.pdf" target="_blank" rel="noopener" class="btn btn-terra btn-sm" style="display:inline-block;margin-right:8px" data-gc-event="download-free-cheatsheet-pdf">Download 1-Page PDF ↓</a>
-          <a href="/guides/greek-island-packing-list/" class="btn btn-navy btn-sm" style="display:inline-block">Read Full Packing Guide ↗</a>
-        </div>
+      <div class="lead-magnet-action" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <a href="/assets/Greece_2027_Free_Cheat_Sheet.pdf" target="_blank" rel="noopener" class="btn btn-terra" data-gc-event="download-free-cheatsheet-pdf">Download 1-Page PDF ↓</a>
+        <a href="/guides/greek-island-packing-list/" class="btn btn-navy" data-gc-event="guides-open-packing">Read Full Packing Guide ↗</a>
       </div>
     </div>
   </div>
 
   <section class="block" style="padding-top:10px;padding-bottom:60px">
-    <div class="grid3">
+    <div class="guide-filter-tabs" id="guideFilterTabs" role="tablist" aria-label="Filter guides by language">
+      <button class="guide-filter-btn active" data-lang="all">All Guides (15)</button>
+      <button class="guide-filter-btn" data-lang="en">English (10)</button>
+      <button class="guide-filter-btn" data-lang="de">Deutsch (5)</button>
+    </div>
+    <div class="grid3" id="guidesGrid">
       
       <!-- NEW: 7-Day Greece 2027 Budget -->
-      <div class="card reveal active">
+      <div class="card reveal active" data-guide-lang="en">
         <div class="ph">
-          <span class="card-badge">New · 2027 Budget</span>
-          <img src="/assets/preview/tablet.jpg" alt="7-Day Greece 2027 Budget Guide" loading="lazy">
+          <span class="card-badge">2027 Budget</span>
+          <img src="/assets/guides/budget_2027.jpg" alt="7-Day Greece 2027 Budget Guide" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -199,10 +193,10 @@
       </div>
 
       <!-- NEW: 10-Day Island Hopping Route -->
-      <div class="card reveal active delay-1">
+      <div class="card reveal active delay-1" data-guide-lang="en">
         <div class="ph">
-          <span class="card-badge">New · 2027 Route</span>
-          <img src="/assets/kdp/kdp_book_b_greek_islands_en.jpg" alt="10-Day Greece Island Hopping Route" loading="lazy">
+          <span class="card-badge">2027 Route</span>
+          <img src="/assets/guides/island_hopping_10d.jpg" alt="10-Day Greece Island Hopping Route" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -215,10 +209,10 @@
       </div>
 
       <!-- NEW: 7-Day Crete Road Trip -->
-      <div class="card reveal active delay-2">
+      <div class="card reveal active delay-2" data-guide-lang="en">
         <div class="ph">
-          <span class="card-badge">New · Crete Road Trip</span>
-          <img src="/assets/kdp/kdp_book_d_crete_en.jpg" alt="7-Day Crete Road Trip Itinerary" loading="lazy">
+          <span class="card-badge">Crete 2027</span>
+          <img src="/assets/guides/crete_roadtrip.jpg" alt="7-Day Crete Road Trip Itinerary" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -231,10 +225,10 @@
       </div>
 
       <!-- NEW DE: Kreta Rundreise 7 Tage -->
-      <div class="card reveal active" lang="de">
+      <div class="card reveal active" lang="de" data-guide-lang="de">
         <div class="ph">
-          <span class="card-badge">Neu · Deutsch 🇩🇪</span>
-          <img src="/assets/kdp/kdp_book_c_kreta_de.jpg" alt="Kreta Rundreise 7 Tage (2027)" loading="lazy">
+          <span class="card-badge">Deutsch · Kreta</span>
+          <img src="/assets/guides/de_kreta_7d.jpg" alt="Kreta Rundreise 7 Tage (2027)" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -247,10 +241,10 @@
       </div>
 
       <!-- NEW DE: Griechenland Inselhopping 10 Tage -->
-      <div class="card reveal active delay-1" lang="de">
+      <div class="card reveal active delay-1" lang="de" data-guide-lang="de">
         <div class="ph">
-          <span class="card-badge">Neu · Deutsch 🇩🇪</span>
-          <img src="/assets/kdp/kdp_book_a_kykladen_de.jpg" alt="Griechenland Inselhopping 10 Tage Route (2027)" loading="lazy">
+          <span class="card-badge">Deutsch · Kykladen</span>
+          <img src="/assets/guides/de_inselhopping.jpg" alt="Griechenland Inselhopping 10 Tage Route (2027)" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -263,10 +257,10 @@
       </div>
 
       <!-- NEW DE: Griechenland Urlaub Kosten 2027 -->
-      <div class="card reveal active delay-2" lang="de">
+      <div class="card reveal active delay-2" lang="de" data-guide-lang="de">
         <div class="ph">
-          <span class="card-badge">Neu · Deutsch 🇩🇪</span>
-          <img src="/assets/preview/itinerary.jpg" alt="Was kostet 1 Woche Griechenland Urlaub 2027" loading="lazy">
+          <span class="card-badge">Deutsch · Budget</span>
+          <img src="/assets/guides/de_kosten_2027.jpg" alt="Was kostet 1 Woche Griechenland Urlaub 2027" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -280,10 +274,10 @@
 
       
       <!-- NEW: Athens 2-Day Itinerary 2027 -->
-      <div class="card reveal active">
+      <div class="card reveal active" data-guide-lang="en">
         <div class="ph">
-          <span class="card-badge">New · Athens 2027</span>
-          <img src="/assets/preview/tablet.jpg" alt="Athens 2-Day Local Itinerary 2027" loading="lazy">
+          <span class="card-badge">Athens 2027</span>
+          <img src="/assets/guides/athens_2day.jpg" alt="Athens 2-Day Local Itinerary 2027" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -296,10 +290,10 @@
       </div>
 
       <!-- NEW: Best Month to Visit Greece 2027 -->
-      <div class="card reveal active delay-1">
+      <div class="card reveal active delay-1" data-guide-lang="en">
         <div class="ph">
-          <span class="card-badge">New · 2027 Calendar</span>
-          <img src="/assets/kdp/kdp_book_b_greek_islands_en.jpg" alt="Best Month to Visit Greece 2027" loading="lazy">
+          <span class="card-badge">2027 Calendar</span>
+          <img src="/assets/guides/best_month.jpg" alt="Best Month to Visit Greece 2027" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -312,10 +306,10 @@
       </div>
 
       <!-- NEW DE: Athen in 2 Tagen 2027 -->
-      <div class="card reveal active delay-2" lang="de">
+      <div class="card reveal active delay-2" lang="de" data-guide-lang="de">
         <div class="ph">
-          <span class="card-badge">Neu · Deutsch 🇩🇪</span>
-          <img src="/assets/kdp/kdp_book_a_kykladen_de.jpg" alt="Athen in 2 Tagen Reiseplan 2027" loading="lazy">
+          <span class="card-badge">Deutsch · Athen</span>
+          <img src="/assets/guides/de_athen_2d.jpg" alt="Athen in 2 Tagen Reiseplan 2027" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -328,10 +322,10 @@
       </div>
 
       <!-- NEW DE: Beste Reisezeit Griechenland 2027 -->
-      <div class="card reveal active" lang="de">
+      <div class="card reveal active" lang="de" data-guide-lang="de">
         <div class="ph">
-          <span class="card-badge">Neu · Deutsch 🇩🇪</span>
-          <img src="/assets/kdp/kdp_book_c_kreta_de.jpg" alt="Beste Reisezeit Griechenland 2027" loading="lazy">
+          <span class="card-badge">Deutsch · Wetter</span>
+          <img src="/assets/guides/de_reisezeit.jpg" alt="Beste Reisezeit Griechenland 2027" loading="lazy">
         </div>
         <div class="body">
           <div>
@@ -457,6 +451,7 @@
         <h4>Connect</h4>
         <a href="https://www.instagram.com/onthewaytogreece/" target="_blank" rel="noopener">Instagram @onthewaytogreece</a>
         <a href="https://www.tiktok.com/@onthewaytogreece" target="_blank" rel="noopener">TikTok @onthewaytogreece</a>
+        <a href="https://www.facebook.com/profile.php?id=61596968443092" target="_blank" rel="noopener">Facebook — On The Way To Greece</a>
         <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">Etsy Shop Profile</a>
       </div>
     </div>
@@ -497,6 +492,34 @@ if (leadFormGuides) {
     }
   });
 }
+</script>
+<script>
+document.querySelectorAll('#guideFilterTabs .guide-filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#guideFilterTabs .guide-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const lang = btn.dataset.lang;
+    document.querySelectorAll('#guidesGrid .card').forEach(card => {
+      card.style.display = (lang === 'all' || card.dataset.guideLang === lang) ? '' : 'none';
+    });
+  });
+});
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>

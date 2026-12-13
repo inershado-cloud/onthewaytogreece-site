@@ -25,7 +25,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -37,7 +37,7 @@
       </a>
       <nav class="links">
         <a href="/#planners">Highlights</a>
-        <a href="/planners/">By Region (110+)</a>
+        <a href="/planners/">By Region (124+)</a>
         <a href="/guides/">Travel Guides</a>
         <a href="/links/" class="active">Links Hub</a>
         <a href="/#how">How It Works</a>
@@ -59,7 +59,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 110+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link">Free Travel Guides</a>
   <a href="/links/" class="mobile-link" style="color:var(--terra);font-weight:600">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -156,7 +156,7 @@
     <!-- Frosted Glassmorphism Bio Card -->
     <div class="links-content-card reveal active">
       <img class="links-avatar" src="/logo.jpg" alt="On The Way To Greece" width="92" height="92">
-      <span class="links-badge-local">🇬🇷 Curated by an Athens Local</span>
+      <span class="links-badge-local">★ Curated by an Athens Local</span>
       <h1 class="links-title">On The Way To Greece</h1>
       <p class="links-subtitle">Printable and GoodNotes travel planners with day-by-day itineraries, scan-to-map QR codes, and authentic taverna secrets.</p>
 
@@ -267,24 +267,14 @@
           </div>
         </div>
 
-        <!-- High-Converting Lead Magnet Box -->
+        <!-- Instant 1-Click Free Resource Box (Zero Friction, Honest Download) -->
         <div class="lead-magnet-box">
-          <span class="lead-magnet-badge">🎁 Free 2027 Instant Download</span>
-          <h2 class="lead-magnet-title">2027 Greek Island Packing &amp; Ferry Cheat Sheet</h2>
-          <p class="lead-magnet-desc">What to pack (and what to leave home) for Greek summer, cobblestone-safe footwear tips, meltemi wind essentials, and how to avoid hidden ferry fees.</p>
-          
-          <div id="leadMagnetFormWrap">
-            <form class="lead-magnet-form" id="leadMagnetForm">
-              <input type="email" id="leadEmail" class="lead-magnet-input" required placeholder="Enter your email address" aria-label="Your email address">
-              <button type="submit" class="lead-magnet-btn">Get Free Guide ↓</button>
-            </form>
-            <p class="lead-magnet-fineprint">🔒 100% free guide. No spam, ever. Or <a href="/guides/greek-island-packing-list/" data-gc-event="click-free-packing-direct" style="color:inherit;font-weight:600;text-decoration:underline">read it right now ↗</a></p>
-          </div>
-
-          <div class="lead-magnet-success" id="leadSuccessBox">
-            <b>🎉 You're all set!</b>
-            <p style="margin:6px 0 12px;font-size:13px">Your 2027 Greek Island Packing Checklist &amp; Ferry Cheat Sheet is ready:</p>
-            <a href="/guides/greek-island-packing-list/" class="btn btn-navy btn-sm" style="display:inline-block" data-gc-event="click-free-packing-after-signup">Read / Download Free Guide ↗</a>
+          <span class="lead-magnet-badge">🎁 Free 2027 Instant Download · No Email Required</span>
+          <h2 class="lead-magnet-title">2027 Greece Cheat Sheet &amp; Packing Guide</h2>
+          <p class="lead-magnet-desc">10-day zero-backtrack route, honest Euro budget, Blue Star vs. SeaJets ferry rules, cobblestone footwear tips, and 5 tourist traps to skip.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px">
+            <a href="/assets/Greece_2027_Free_Cheat_Sheet.pdf" target="_blank" rel="noopener" class="btn btn-terra btn-sm" data-gc-event="links-download-pdf">Download 1-Page PDF ↓</a>
+            <a href="/guides/greek-island-packing-list/" class="btn btn-navy btn-sm" data-gc-event="links-read-packing">Read Full Packing Guide ↗</a>
           </div>
         </div>
 
@@ -444,6 +434,22 @@ document.querySelectorAll('[data-gc-event]').forEach((el) => {
     }
   });
 });
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>

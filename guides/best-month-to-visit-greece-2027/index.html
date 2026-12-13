@@ -39,7 +39,7 @@
 <div class="header-container" id="headerContainer">
   <div class="bar">
     <span class="badge-pulse"></span>
-    <span><b>🎁 Holiday Gift &amp; 2027 Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable planners with QR maps!</span>
+    <span><b>🎁 2027 Greece Planning:</b> $9.99 Amazon paperbacks (Prime) + 124+ printable &amp; GoodNotes planners with QR maps!</span>
   </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
@@ -73,7 +73,7 @@
 <!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
-  <a href="/planners/" class="mobile-link">All 124+ Regions</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
   <a href="/guides/" class="mobile-link" style="color:var(--terra);font-weight:600">Free Travel Guides</a>
   <a href="/links/" class="mobile-link">Links Hub</a>
   <a href="/#how" class="mobile-link">How It Works</a>
@@ -173,7 +173,7 @@
 <section class="block" style="padding-top:20px"><div class="prose">
 
 <h2>Greece 2027 Month-by-Month Weather, Sea &amp; Price Table</h2>
-<table class="guide-table">
+<div class="table-scroll"><table class="guide-table">
   <thead><tr><th>Month</th><th>Air / Sea Temp</th><th>Crowds &amp; Prices</th><th>Local Verdict (2027)</th></tr></thead>
   <tbody>
     <tr><td><strong>April</strong></td><td>20°C / 17°C</td><td>Low · -40% hotels</td><td>Ideal for Athens, Delphi, Meteora &amp; Greek Easter; too cool for long swims</td></tr>
@@ -183,7 +183,7 @@
     <tr><td><strong>September</strong></td><td>28°C / 25°C</td><td>Medium · -25%</td><td><strong>#1 Local Pick Overall:</strong> warmest sea of the year, golden light, calm beaches</td></tr>
     <tr><td><strong>October</strong></td><td>23°C / 22°C</td><td>Low · -35%</td><td>Still swimmable in Crete &amp; Rhodes through Oct 25; small Cyclades start closing Oct 15</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <div class="look-inside-card" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#faf7f1;border:1.5px solid #e4d8c5;border-left:5px solid var(--terra,#b85d38);border-radius:16px;padding:20px 22px;margin:26px 0;box-shadow:0 8px 24px rgba(12,35,64,0.07)">
   <div style="display:flex;gap:10px;flex-shrink:0">
@@ -275,6 +275,22 @@ document.querySelectorAll('[data-gc-event]').forEach((el) => {
     }
   });
 });
+</script>
+<script>
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer');
+    var md = document.getElementById('mobileDrawer');
+    if (hc && md) {
+      var h = hc.offsetHeight;
+      md.style.top = h + 'px';
+      md.style.maxHeight = 'calc(100vh - ' + h + 'px)';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
 </script>
 </body>
 </html>
