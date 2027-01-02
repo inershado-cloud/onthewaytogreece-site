@@ -87,7 +87,9 @@
   .faq-list summary { font-weight:700; color:var(--navy,#0c2340); cursor:pointer; font-size:15.5px; }
   .faq-list p { margin:10px 0 0; font-size:14.5px; line-height:1.6; color:#334155; }
   .sources-box { background:#faf7f1; border:1.5px solid #e4dcd0; border-radius:16px; padding:18px 22px; margin-top:26px; font-size:13.5px; color:#334155; line-height:1.6; }
+  .scroll-hint { display:none; font-size:12.5px; font-weight:600; color:#64748b; margin:0 0 6px; }
   .hidden { display:none !important; }
+  @media (max-width: 640px) { .scroll-hint { display:block; } }
   @media (max-width: 600px) { .nav-actions .btn { display:none !important; } }
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://onthewaytogreece.gr/"},{"@type":"ListItem","position":2,"name":"Guides & Tools","item":"https://onthewaytogreece.gr/guides/"},{"@type":"ListItem","position":3,"name":"Greece Property Tax, 7% Retiree & Visa Estimator 2027","item":"https://onthewaytogreece.gr/calculators/greece-property-tax-2027/"}]},{"@context":"https://schema.org","@type":"WebApplication","name":"Greece Property Closing Costs, 7% Retiree Tax & Visa Estimator (2027)","url":"https://onthewaytogreece.gr/calculators/greece-property-tax-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who pays Greece's 15.45% property transfer tax from July 1, 2027 — and who may be exempt?","acceptedAnswer":{"@type":"Answer","text":"Under Law 5355/2026, individual buyers who are tax residents outside the EU and EEA (including US, UK, Swiss, Canadian, and Australian tax residents) may face an increased 15.45% transfer tax on residential final notarial deeds signed on or after July 1, 2027. The test is tax residence when tax liability arises, not passport. Buyers covered by Article 42 first-home relief categories (Greek citizens, certain ethnic Greeks, EU/EEA citizens, refugees, and long-term residents living or intending to settle in Greece) are excluded from the hike, though whether all additional first-home conditions apply remains unsettled. EU/EEA tax residents remain at 3.09%."}},{"@type":"Question","name":"Does a new-build property in Greece pay transfer tax or 24% VAT in 2027?","acceptedAnswer":{"@type":"Answer","text":"Transfer tax (3.09% or 15.45%) applies to resale homes and to new builds only where the developer applied for Greece's VAT suspension (currently extended through December 31, 2027). If the developer did not apply for suspension, 24% VAT applies instead of transfer tax."}},{"@type":"Question","name":"Does Greece's 7% flat foreign pensioner tax (Article 5B) save money for US citizens or low pensions?","acceptedAnswer":{"@type":"Answer","text":"Not always. US citizens are taxed on worldwide income regardless of residence, and relief under the 1950 US-Greece tax treaty is limited and complex, so net savings may be zero or negative. For single pensioners of any nationality with foreign income below roughly €14,100 per year, Greece's normal progressive income tax scale can be cheaper than a flat 7%. German civil-service pensions, UK government-service pensions, and German rental income also remain subject to source-country treaty rules."}},{"@type":"Question","name":"Which Greek residence permit applies to non-EU retirees vs. remote workers in 2027?","acceptedAnswer":{"@type":"Answer","text":"Non-EU retirees rely on the Financially Independent Person (FIP) permit (€3,500/month passive income, no Greek employment), because the Digital Nomad Visa (€3,500/month +20% spouse +15% per child) is strictly for remote workers employed by or contracting for non-Greek entities and requires applying for a Type D national visa at a Greek consulate first (effective February 6, 2026). Golden Visa investments (€800k / €400k / €250k) receive no exemption from the 15.45% post-July 2027 transfer tax."}}]}]</script>
@@ -138,7 +140,7 @@
 
   <div class="verified-bar">
     <span class="v-pill">Last verified: January 2, 2027</span>
-    <span class="v-pill">Zero tracking scripts &middot; Runs 100% locally in your browser</span>
+    <span class="v-pill">No ad scripts or cookies &middot; Runs 100% locally in your browser</span>
     <span><a href="#sources" style="color:var(--terra);font-weight:700">Law &amp; AADE Sources &darr;</a> &middot; <a href="#faq" style="color:var(--terra);font-weight:700">FAQ &darr;</a></span>
   </div>
 
@@ -302,7 +304,7 @@
           </div>
           <div class="kpi">
             <div class="kpi-k">Normal Greek Scale</div>
-            <div id="retNorm" class="kpi-v">&euro;7,600</div>
+            <div id="retNorm" class="kpi-v">&euro;7,243</div>
             <div class="kpi-s">Indicative progressive</div>
           </div>
           <div class="kpi dark">
@@ -410,6 +412,7 @@
   <!-- Quick Reference Table -->
   <section class="prose" style="max-width:960px">
     <h2>2027 Greece Property Transfer Tax Summary (Law 5355/2026)</h2>
+    <div class="scroll-hint">&larr; Swipe table horizontally to see all columns &rarr;</div>
     <div class="table-scroll"><table class="guide-table">
       <thead><tr><th>Buyer Category (Tax Residence at Deed Signing)</th><th>Before Jul 1, 2027</th><th>On/After Jul 1, 2027</th><th>Indicative Tax on &euro;300k</th></tr></thead>
       <tbody>
@@ -444,9 +447,9 @@
       <strong>Primary Legal &amp; Official References (Verified January 2, 2027):</strong>
       <ul style="margin:8px 0 0;padding-left:20px">
         <li>Greek Law 5355/2026 &amp; Hellenic Notary Association Circular <a href="https://notarius.gr/uploads/egiklioi2026/Egkiklios_SESSE_16_16-11-2026.pdf" target="_blank" rel="noopener">SESSE 16/2026 (PDF)</a> (non-EU 15% transfer tax + 3% municipal surcharge = 15.45%, effective July 1, 2027, Art. 42 exclusions).</li>
-        <li>Greek Independent Authority for Public Revenue (<a href="https://www.aade.gr/" target="_blank" rel="noopener">AADE / myPROPERTY</a>) &mdash; objective property values (<em>antikeimeniki axia</em>), transfer tax declarations &amp; KEFODE Article 5B filings.</li>
-        <li>Greek Income Tax Code (Law 4172/2013), Article 5B (7% foreign pensioner regime, Oct 31 filing, Dec single lump-sum payment) &amp; bilateral Double Taxation Agreements (1950 US–Greece treaty, DE–GR &amp; UK–GR treaties).</li>
-        <li>Greek Migration Code (Law 5038/2023) &mdash; Financially Independent Person (FIP), Digital Nomad Visa (consulate Type D requirement effective Feb 6, 2026), and Golden Visa (&euro;800k / &euro;400k / &euro;250k tiers).</li>
+        <li>Greek Independent Authority for Public Revenue (<a href="https://www.aade.gr/" target="_blank" rel="noopener">AADE</a>) &amp; official <a href="https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy/keimena-symbaseon-symfonion-apofygis-diplis-forologias-tis-elladas" target="_blank" rel="noopener">Greece Double Taxation Treaties Registry</a> (1950 US–Greece, DE–GR &amp; UK–GR treaties).</li>
+        <li>Greek Income Tax Code (<a href="https://www.taxheaven.gr/law/4172/2013" target="_blank" rel="noopener">Law 4172/2013</a>, Article 5B 7% foreign pensioner regime) &amp; 2026+ progressive Greek income tax scale (<a href="https://taxsummaries.pwc.com/greece/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC Greece Tax Summary</a>: 9% / 20% / 26% / 34% / 39% / 44%).</li>
+        <li>Greek Migration Code (<a href="https://migration.gov.gr/en/kodikas-metanasteysis/" target="_blank" rel="noopener">Law 5038/2023 — Ministry of Migration &amp; Asylum</a>) &mdash; Financially Independent Person (FIP), Digital Nomad Visa (consulate Type D requirement effective Feb 6, 2026), and Golden Visa (&euro;800k / &euro;400k / &euro;250k tiers).</li>
       </ul>
     </div>
   </section>
@@ -503,14 +506,15 @@ function calcNotary(base) {
   return fee * 1.24; // + 24% VAT
 }
 
-// Indicative Greek progressive income tax for single pensioner (standard brackets + ~€777 base credit tapered above €12k)
+// Indicative Greek progressive income tax for single pensioner (2026+ brackets: 9/20/26/34/39/44% + ~€777 base credit tapered above €12k)
 function calcGreekNormalTax(inc) {
   let t = 0;
   t += Math.min(inc, 10000) * 0.09;
-  if (inc > 10000) t += Math.min(inc - 10000, 10000) * 0.22;
-  if (inc > 20000) t += Math.min(inc - 20000, 10000) * 0.28;
-  if (inc > 30000) t += Math.min(inc - 30000, 10000) * 0.36;
-  if (inc > 40000) t += (inc - 40000) * 0.44;
+  if (inc > 10000) t += Math.min(inc - 10000, 10000) * 0.20;
+  if (inc > 20000) t += Math.min(inc - 20000, 10000) * 0.26;
+  if (inc > 30000) t += Math.min(inc - 30000, 10000) * 0.34;
+  if (inc > 40000) t += Math.min(inc - 40000, 20000) * 0.39;
+  if (inc > 60000) t += (inc - 60000) * 0.44;
   const credit = Math.max(0, 777 - Math.max(0, (inc - 12000) / 1000) * 20);
   return Math.max(0, t - credit);
 }

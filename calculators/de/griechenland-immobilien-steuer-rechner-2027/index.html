@@ -87,7 +87,9 @@
   .faq-list summary { font-weight:700; color:var(--navy,#0c2340); cursor:pointer; font-size:15.5px; }
   .faq-list p { margin:10px 0 0; font-size:14.5px; line-height:1.6; color:#334155; }
   .sources-box { background:#faf7f1; border:1.5px solid #e4dcd0; border-radius:16px; padding:18px 22px; margin-top:26px; font-size:13.5px; color:#334155; line-height:1.6; }
+  .scroll-hint { display:none; font-size:12.5px; font-weight:600; color:#64748b; margin:0 0 6px; }
   .hidden { display:none !important; }
+  @media (max-width: 640px) { .scroll-hint { display:block; } }
   @media (max-width: 600px) { .nav-actions .btn { display:none !important; } }
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://onthewaytogreece.gr/"},{"@type":"ListItem","position":2,"name":"Guides & Rechner","item":"https://onthewaytogreece.gr/guides/"},{"@type":"ListItem","position":3,"name":"Griechenland Immobilien- & 7% Rentnersteuer-Rechner 2027","item":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/"}]},{"@context":"https://schema.org","@type":"WebApplication","name":"Griechenland Kaufnebenkosten, 7 % Rentnersteuer & Visa-Rechner (2027)","url":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie hoch ist die Grunderwerbsteuer in Griechenland 2027 für EU- und Schweizer Käufer?","acceptedAnswer":{"@type":"Answer","text":"Für in der EU oder im EWR steuerlich ansässige Käufer (z. B. Deutschland, Österreich) bleibt die Grunderwerbsteuer bei 3,09 %. Da die Schweiz und das Vereinigte Königreich nicht Teil von EU/EWR sind, können dort steuerlich ansässige Privatkäufer ab dem 1. Juli 2027 nach Gesetz 5355/2026 einem Satz von 15,45 % unterliegen, sofern keine Ausnahme nach Artikel 42 greift."}},{"@type":"Question","name":"Lohnt sich die 7 % Rentnersteuer in Griechenland (Artikel 5B) für alle deutschen Rentner?","acceptedAnswer":{"@type":"Answer","text":"Nicht immer. Bei einer alleinstehenden Person mit niedrigen Einkünften unter etwa 14.100 € pro Jahr kann der reguläre griechische Steuertarif günstiger sein als pauschal 7 %. Zudem bleiben deutsche Beamtenpensionen und Mieteinnahmen aus deutschen Immobilien nach dem DBA in der Regel in Deutschland steuerpflichtig; bei einem Wegzug sollte außerdem § 2 AStG mit einem Steuerberater geprüft werden."}},{"@type":"Question","name":"Gilt beim Neubau in Griechenland 2027 Grunderwerbsteuer oder 24 % Mehrwertsteuer?","acceptedAnswer":{"@type":"Answer","text":"Die Aussetzung der 24 %-Neubau-Mehrwertsteuer gilt bis 31. Dezember 2027 nur für Bauträger, die diese Aussetzung ausdrücklich beantragt haben. Ansonsten fallen beim Neubau 24 % Mehrwertsteuer anstelle der Grunderwerbsteuer an."}}]}]</script>
@@ -138,7 +140,7 @@
 
   <div class="verified-bar">
     <span class="v-pill">Zuletzt geprüft: 2. Januar 2027</span>
-    <span class="v-pill">Ohne Werbe-Skripte &middot; Läuft lokal im Browser</span>
+    <span class="v-pill">Ohne Werbe-Skripte &amp; Cookies &middot; Läuft lokal im Browser</span>
     <span><a href="#sources" style="color:var(--terra);font-weight:700">Gesetze &amp; Quellen &darr;</a> &middot; <a href="#faq" style="color:var(--terra);font-weight:700">FAQ &darr;</a></span>
   </div>
 
@@ -300,7 +302,7 @@
           </div>
           <div class="kpi">
             <div class="kpi-k">Regulärer GR-Tarif</div>
-            <div id="retNorm" class="kpi-v">7.600 &euro;</div>
+            <div id="retNorm" class="kpi-v">7.243 &euro;</div>
             <div class="kpi-s">Indikativ progressiv</div>
           </div>
           <div class="kpi dark">
@@ -321,11 +323,11 @@
       <div id="panelVisa" class="hidden">
         <div class="ctrl-grid">
           <div class="ctrl-box full">
-            <div class="ctrl-head"><span class="ctrl-lbl">EU-Bürger vs. Nicht-EU-Bürger (z. B. Schweiz / UK / USA)</span></div>
+            <div class="ctrl-head"><span class="ctrl-lbl">Aufenthaltsrecht: EU / EWR &amp; Schweiz (Freizügigkeit) vs. Drittstaaten (UK, USA, CA)</span></div>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;font-size:13.5px;line-height:1.5">
               <div style="background:#fff;border:1.5px solid #cbd9e6;border-radius:12px;padding:12px 14px">
-                <strong style="color:var(--navy)">1. EU / EWR-Bürger (DE, AT) &amp; Schweiz</strong><br>
-                Bürger aus Deutschland, Österreich und der EU genießen volle Freizügigkeit (kein Visum nötig; Anmeldung ab 90 Tagen vor Ort).
+                <strong style="color:var(--navy)">1. EU / EWR-Bürger (DE, AT) &amp; Schweiz (Freizügigkeit)</strong><br>
+                Bürger aus Deutschland, Österreich, der EU/EWR sowie der Schweiz (bilaterales Freizügigkeitsabkommen) benötigen kein Visum (Anmeldung ab 90 Tagen vor Ort). <em>Hinweis: Steuerlich zählt die Schweiz beim Hauskauf (15,45 %-Regel) jedoch als Nicht-EU/EWR!</em>
               </div>
               <div style="background:#fff;border:1.5px solid #cbd9e6;border-radius:12px;padding:12px 14px">
                 <strong style="color:var(--navy)">2. Nicht-EU-Rentner: FIP-Aufenthaltserlaubnis</strong><br>
@@ -397,6 +399,7 @@
 
   <section class="prose" style="max-width:960px">
     <h2>Überblick: Grunderwerbsteuer in Griechenland 2027 (Gesetz 5355/2026)</h2>
+    <div class="scroll-hint">&larr; Tabelle seitlich wischen f&uuml;r alle Spalten &rarr;</div>
     <div class="table-scroll"><table class="guide-table">
       <thead><tr><th>Käufergruppe (Steuerliche Ansässigkeit bei Vertrag)</th><th>Vor 1. Juli 2027</th><th>Ab 1. Juli 2027</th><th>Beispiel 300.000 &euro;</th></tr></thead>
       <tbody>
@@ -426,8 +429,9 @@
       <strong>Gesetzes- &amp; Behördenquellen (Geprüft am 2. Januar 2027):</strong>
       <ul style="margin:8px 0 0;padding-left:20px">
         <li>Griechisches Gesetz 5355/2026 &amp; Rundschreiben der Griechischen Notarkammer <a href="https://notarius.gr/uploads/egiklioi2026/Egkiklios_SESSE_16_16-11-2026.pdf" target="_blank" rel="noopener">SESSE 16/2026 (PDF)</a>.</li>
-        <li>Griechische Steuerbehörde (<a href="https://www.aade.gr/" target="_blank" rel="noopener">AADE / myPROPERTY</a>) &mdash; Einheitswerte, Grunderwerbsteuer &amp; KEFODE (Art. 5B).</li>
-        <li>Griechisches EStG (Gesetz 4172/2013), Artikel 5B (7 % Rentnersteuer) sowie Doppelbesteuerungsabkommen (DBA Deutschland–Griechenland &amp; &sect; 2 AStG).</li>
+        <li>Griechische Steuerbehörde (<a href="https://www.aade.gr/" target="_blank" rel="noopener">AADE</a>) &amp; offizielles <a href="https://www.aade.gr/diethni-themata/themata-diethnoys-forologikoy-periehomenoy/keimena-symbaseon-symfonion-apofygis-diplis-forologias-tis-elladas" target="_blank" rel="noopener">Verzeichnis der Doppelbesteuerungsabkommen (DBA)</a>.</li>
+        <li>Griechisches EStG (<a href="https://www.taxheaven.gr/law/4172/2013" target="_blank" rel="noopener">Gesetz 4172/2013</a>, Artikel 5B &mdash; 7 % Rentnersteuer) &amp; griechischer Einkommensteuertarif ab 2026 (<a href="https://taxsummaries.pwc.com/greece/individual/taxes-on-personal-income" target="_blank" rel="noopener">PwC Greece Tax Summary</a>: 9 / 20 / 26 / 34 / 39 / 44 %).</li>
+        <li>Griechisches Migrationsgesetzbuch (<a href="https://migration.gov.gr/en/kodikas-metanasteysis/" target="_blank" rel="noopener">Gesetz 5038/2023 — Migrationsministerium</a>) &mdash; FIP-Aufenthaltserlaubnis, Digital Nomad Visa &amp; Golden Visa.</li>
       </ul>
     </div>
   </section>
@@ -487,10 +491,11 @@ function calcNotary(base) {
 function calcGreekNormalTax(inc) {
   let t = 0;
   t += Math.min(inc, 10000) * 0.09;
-  if (inc > 10000) t += Math.min(inc - 10000, 10000) * 0.22;
-  if (inc > 20000) t += Math.min(inc - 20000, 10000) * 0.28;
-  if (inc > 30000) t += Math.min(inc - 30000, 10000) * 0.36;
-  if (inc > 40000) t += (inc - 40000) * 0.44;
+  if (inc > 10000) t += Math.min(inc - 10000, 10000) * 0.20;
+  if (inc > 20000) t += Math.min(inc - 20000, 10000) * 0.26;
+  if (inc > 30000) t += Math.min(inc - 30000, 10000) * 0.34;
+  if (inc > 40000) t += Math.min(inc - 40000, 20000) * 0.39;
+  if (inc > 60000) t += (inc - 60000) * 0.44;
   const credit = Math.max(0, 777 - Math.max(0, (inc - 12000) / 1000) * 20);
   return Math.max(0, t - credit);
 }
