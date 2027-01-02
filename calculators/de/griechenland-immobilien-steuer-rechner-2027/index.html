@@ -3,103 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Griechenland Immobilien-Kaufnebenkosten &amp; 7 % Rentnersteuer-Rechner (2027) | On The Way To Greece</title>
-<meta name="description" content="Kostenloser Griechenland-Rechner 2027 auf Deutsch: Hauskauf-Nebenkosten (3,09 % EU-Steuer vs. 15,45 % Nicht-EU ab 1. Juli 2027), 7 % Rentnersteuer-Ersparnis (Art. 5B) &amp; Digital-Nomad-/Golden-Visa-Check.">
+<title>Griechenland Kaufnebenkosten, 7 % Rentnersteuer &amp; Visa-Rechner (2027) | On The Way To Greece</title>
+<meta name="description" content="Unverbindlicher Griechenland-Rechner 2027 auf Deutsch: Kaufnebenkosten (3,09 % EU/EWR vs. 15,45 % Nicht-EU ab 1. Juli 2027, Art. 42, 24 % Neubau-MwSt. &amp; Notar-Staffel), 7 % Rentnersteuer Break-even (inkl. Beamtenpensionen &amp; § 2 AStG) sowie FIP &amp; Visa.">
 <link rel="canonical" href="https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/">
 <link rel="alternate" hreflang="en" href="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
 <link rel="alternate" hreflang="de" href="https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/">
 <link rel="alternate" hreflang="x-default" href="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Griechenland Hauskauf-Nebenkosten &amp; 7 % Rentnersteuer-Rechner (2027)">
-<meta property="og:description" content="Berechne Kaufnebenkosten (3,09 % EU-Steuer, Notar, Grundbuch), deine 15-Jahres-Ersparnis mit der 7 % Rentnersteuer &amp; Visa-Grenzen 2027.">
+<meta property="og:title" content="Griechenland Kaufnebenkosten, 7 % Rentnersteuer &amp; Visa-Rechner (2027)">
+<meta property="og:description" content="Berechne Kaufnebenkosten nach Gesetz 5355/2026 (Notar-Staffel, Grundbuch, Neubau-MwSt.), 7 % Rentnersteuer Break-even (Art. 5B) &amp; Visa-Regeln 2027.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/">
-<meta property="og:image" content="https://onthewaytogreece.gr/assets/guides/de_athen_flughafen_transfer_2027.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://onthewaytogreece.gr/assets/guides/calc_property_2027_de.jpg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/style.css?v=20261213">
 <style>
-  .calc-shell { display:grid; grid-template-columns:1.55fr 1fr; gap:28px; align-items:start; margin:24px 0 40px; }
+  .calc-shell { display:grid; grid-template-columns:1.58fr 1fr; gap:26px; align-items:start; margin:22px 0 38px; }
   .calc-shell > * { min-width:0; }
-  .table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
   @media (max-width: 960px) { .calc-shell { grid-template-columns:1fr; } }
-  .calc-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:20px; padding:26px; box-shadow:0 12px 32px rgba(12,35,64,0.07); }
-  .calc-tabs { display:flex; flex-wrap:wrap; gap:8px; background:#f2ede4; padding:6px; border-radius:14px; margin-bottom:22px; }
-  .calc-tab { flex:1; min-width:140px; border:none; background:transparent; color:#475569; font:700 14.5px 'Jost',sans-serif; padding:11px 14px; border-radius:10px; cursor:pointer; transition:all 0.18s; }
+  .verified-bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:12px 0 18px; font-size:13.5px; color:#334155; }
+  .v-pill { background:#eef4f9; border:1px solid #cbd9e6; color:#0c2340; font-weight:700; padding:5px 12px; border-radius:999px; font-size:12.5px; }
+  .calc-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:20px; padding:24px; box-shadow:0 12px 32px rgba(12,35,64,0.07); }
+  .calc-tabs { display:flex; flex-wrap:wrap; gap:8px; background:#f2ede4; padding:6px; border-radius:14px; margin-bottom:20px; }
+  .calc-tab { flex:1; min-width:130px; border:none; background:transparent; color:#475569; font:700 14px 'Jost',system-ui,sans-serif; padding:11px 12px; border-radius:10px; cursor:pointer; }
   .calc-tab.active { background:var(--navy,#0c2340); color:#fff; box-shadow:0 4px 12px rgba(12,35,64,0.2); }
-  .ctrl-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:18px; }
+  .ctrl-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px; }
   @media (max-width: 640px) { .ctrl-grid { grid-template-columns:1fr; } }
-  .ctrl-box { background:#faf7f1; border:1.5px solid #e5ddd0; border-radius:14px; padding:15px 18px; }
+  .ctrl-box { background:#faf7f1; border:1.5px solid #e5ddd0; border-radius:14px; padding:14px 16px; }
   .ctrl-box.full { grid-column:1 / -1; }
-  .ctrl-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
-  .ctrl-lbl { font-size:14px; font-weight:700; color:#334155; }
-  .ctrl-num { font-size:24px; font-weight:800; color:var(--navy,#0c2340); font-variant-numeric:tabular-nums; }
+  .ctrl-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:9px; flex-wrap:wrap; }
+  .ctrl-lbl { font-size:13.5px; font-weight:700; color:#334155; }
+  .ctrl-num { font-size:22px; font-weight:800; color:var(--navy,#0c2340); font-variant-numeric:tabular-nums; }
+  .num-input-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:10px; }
+  @media (max-width: 640px) { .num-input-row { grid-template-columns:1fr; } }
+  .num-field label { display:block; font-size:12.5px; font-weight:700; color:#475569; margin-bottom:4px; }
+  .num-field input, .sel-field { width:100%; padding:9px 12px; border:1.5px solid #cbd5e1; border-radius:10px; font:700 15px 'Jost',system-ui,sans-serif; color:#0c2340; background:#fff; }
   .calc-range { width:100%; height:8px; accent-color:var(--terra,#b85d38); cursor:pointer; }
   .seg-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .seg-btn { border:1.5px solid #d5ccbe; background:#fff; color:#334155; padding:10px 10px; border-radius:10px; font:700 13.5px 'Jost',sans-serif; cursor:pointer; text-align:center; transition:all 0.15s; }
+  .seg-btn { border:1.5px solid #d5ccbe; background:#fff; color:#334155; padding:9px 8px; border-radius:10px; font:700 13px 'Jost',system-ui,sans-serif; cursor:pointer; text-align:center; }
   .seg-btn.active { background:var(--navy,#0c2340); border-color:var(--navy,#0c2340); color:#fff; }
   .seg-btn.danger.active { background:#b91c1c; border-color:#b91c1c; color:#fff; }
-  .check-row { display:flex; flex-wrap:wrap; gap:16px; margin-top:8px; font-size:14px; color:#334155; }
-  .check-row label { display:inline-flex; align-items:center; gap:7px; cursor:pointer; font-weight:600; }
-  .alert-box { border-radius:14px; padding:15px 18px; margin-bottom:18px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+  .check-row { display:flex; flex-wrap:wrap; gap:14px; margin-top:8px; font-size:13.5px; color:#334155; }
+  .check-row label { display:inline-flex; align-items:flex-start; gap:7px; cursor:pointer; font-weight:600; line-height:1.35; }
+  .alert-box { border-radius:14px; padding:15px 18px; margin-bottom:16px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
   .alert-box.safe { background:#ecfdf5; border:1.5px solid #10b981; color:#065f46; }
   .alert-box.warn { background:#fef2f2; border:1.5px solid #ef4444; color:#991b1b; }
-  .alert-t { font-size:16px; font-weight:800; }
-  .alert-s { font-size:14px; margin-top:2px; opacity:0.94; }
-  .alert-big { font-size:26px; font-weight:900; font-variant-numeric:tabular-nums; }
-  .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:16px; }
+  .alert-box.amber { background:#fffbeb; border:1.5px solid #f59e0b; color:#92400e; }
+  .alert-t { font-size:15.5px; font-weight:800; }
+  .alert-s { font-size:13.5px; margin-top:3px; line-height:1.45; }
+  .alert-big { font-size:24px; font-weight:900; font-variant-numeric:tabular-nums; }
+  .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:16px; }
   @media (max-width: 720px) { .kpi-row { grid-template-columns:repeat(2,1fr); } }
-  .kpi { background:#f8fafc; border:1.5px solid #e2e8f0; border-radius:12px; padding:13px 14px; }
+  .kpi { background:#f8fafc; border:1.5px solid #e2e8f0; border-radius:12px; padding:12px 13px; }
   .kpi.dark { background:var(--navy,#0c2340); border-color:var(--navy,#0c2340); color:#fff; }
-  .kpi-k { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; opacity:0.78; }
-  .kpi-v { font-size:22px; font-weight:800; margin-top:4px; font-variant-numeric:tabular-nums; }
-  .kpi-s { font-size:12.5px; margin-top:2px; opacity:0.82; }
+  .kpi-k { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; opacity:0.78; }
+  .kpi-v { font-size:20px; font-weight:800; margin-top:4px; font-variant-numeric:tabular-nums; }
+  .kpi-s { font-size:12px; margin-top:2px; opacity:0.84; }
   .bar-meta { display:flex; justify-content:space-between; font-size:13.5px; font-weight:700; color:#475569; margin-bottom:7px; flex-wrap:wrap; gap:6px; }
-  .bar-track { height:18px; border-radius:999px; background:#e2e8f0; overflow:hidden; display:flex; margin-bottom:16px; }
-  .bar-seg { height:100%; transition:width 0.35s ease; }
-  .note-list { font-size:14px; color:#334155; padding-left:18px; margin:10px 0 0; line-height:1.55; }
+  .bar-track { height:16px; border-radius:999px; background:#e2e8f0; overflow:hidden; display:flex; margin-bottom:14px; }
+  .bar-seg { height:100%; }
+  .note-list { font-size:13.5px; color:#334155; padding-left:18px; margin:8px 0 0; line-height:1.55; }
   .note-list li { margin-bottom:6px; }
   .calc-disclaimer { margin-top:16px; padding-top:12px; border-top:1px solid #ece5d8; font-size:12.5px; color:#64748b; line-height:1.5; }
   .rail { display:flex; flex-direction:column; gap:16px; }
-  .rail-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:18px; padding:20px; box-shadow:0 8px 22px rgba(12,35,64,0.06); }
+  .rail-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:18px; padding:19px; box-shadow:0 8px 22px rgba(12,35,64,0.06); }
   .rail-card.featured { background:linear-gradient(135deg,#0f2b4c 0%,#1a4475 100%); color:#fff; border-color:#0f2b4c; }
-  .rail-tag { display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:1px; text-transform:uppercase; padding:4px 10px; border-radius:999px; margin-bottom:8px; }
+  .rail-tag { display:inline-block; font-size:11px; font-weight:800; letter-spacing:1px; text-transform:uppercase; padding:4px 10px; border-radius:999px; margin-bottom:8px; }
   .rt-green { background:#dcfce7; color:#166534; }
   .rt-blue { background:#dbeafe; color:#1e40af; }
   .rt-gold { background:#fef3c7; color:#92400e; }
-  .rail-card h3 { font-family:var(--font-serif); font-size:20px; margin:0 0 6px; color:var(--navy,#0c2340); }
+  .rail-card h3 { font-family:var(--font-serif); font-size:19px; margin:0 0 6px; color:var(--navy,#0c2340); }
   .rail-card.featured h3 { color:#fff; }
-  .rail-card p { font-size:14px; line-height:1.5; color:#475569; margin:0 0 14px; }
+  .rail-card p { font-size:13.5px; line-height:1.5; color:#475569; margin:0 0 12px; }
   .rail-card.featured p { color:#dbe6f5; }
-  .guide-table { width:100%; border-collapse:collapse; margin:18px 0 26px; font-size:15px; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 6px 20px rgba(12,27,51,0.06); }
-  .guide-table th { background:var(--navy); color:#fff; text-align:left; padding:12px 15px; font-weight:600; }
-  .guide-table td { padding:11px 15px; border-bottom:1px solid #e7dfd3; color:#1e293b; }
+  .info-link-note { font-size:11.5px; color:#64748b; margin-top:8px; }
+  .table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  .guide-table { width:100%; min-width:540px; border-collapse:collapse; margin:16px 0 24px; font-size:14.5px; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 6px 20px rgba(12,27,51,0.06); }
+  .guide-table th { background:var(--navy); color:#fff; text-align:left; padding:11px 14px; font-weight:600; }
+  .guide-table td { padding:10px 14px; border-bottom:1px solid #e7dfd3; color:#1e293b; }
   .guide-table tr:last-child td { border-bottom:none; }
+  .faq-list details { background:#fff; border:1.5px solid #e4dcd0; border-radius:14px; padding:14px 18px; margin-bottom:12px; }
+  .faq-list summary { font-weight:700; color:var(--navy,#0c2340); cursor:pointer; font-size:15.5px; }
+  .faq-list p { margin:10px 0 0; font-size:14.5px; line-height:1.6; color:#334155; }
+  .sources-box { background:#faf7f1; border:1.5px solid #e4dcd0; border-radius:16px; padding:18px 22px; margin-top:26px; font-size:13.5px; color:#334155; line-height:1.6; }
   .hidden { display:none !important; }
+  @media (max-width: 600px) { .nav-actions .btn { display:none !important; } }
 </style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://onthewaytogreece.gr/"},{"@type":"ListItem","position":2,"name":"Reiseführer","item":"https://onthewaytogreece.gr/guides/"},{"@type":"ListItem","position":3,"name":"Griechenland Immobilien- & 7% Rentnersteuer-Rechner 2027","item":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/"}]},{"@context":"https://schema.org","@type":"WebApplication","name":"Griechenland Immobilien-Kaufnebenkosten & 7 % Rentnersteuer-Rechner (2027)","url":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie hoch ist die Grunderwerbsteuer in Griechenland 2027 für EU- und Schweizer Käufer?","acceptedAnswer":{"@type":"Answer","text":"Für EU- und EWR-Steuerinländer (z. B. Deutschland, Österreich) bleibt die griechische Grunderwerbsteuer auch nach dem 1. Juli 2027 bei regulär 3,09 % (3 % Basis + 3 % Gemeindezuschlag). Für Steuerinländer außerhalb von EU/EWR steigt sie nach Gesetz 5355/2026 für ab dem 1. Juli 2027 unterzeichnete Verträge auf 15,45 %."}},{"@type":"Question","name":"Wie funktioniert die 7 % Pauschalsteuer für Rentner in Griechenland (Artikel 5B)?","acceptedAnswer":{"@type":"Answer","text":"Ausländische Rentner, die ihren steuerlichen Wohnsitz nach Griechenland verlegen und in 5 der letzten 6 Jahre dort nicht steuerpflichtig waren, zahlen maximal 15 Jahre lang pauschal 7 % Einkommensteuer auf sämtliche ausländische Einkünfte (Renten, Dividenden, Mieten). Antragstellung bis 31. Oktober über KEFODE, Zahlung als Einmalbetrag bis Ende Dezember."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://onthewaytogreece.gr/"},{"@type":"ListItem","position":2,"name":"Guides & Rechner","item":"https://onthewaytogreece.gr/guides/"},{"@type":"ListItem","position":3,"name":"Griechenland Immobilien- & 7% Rentnersteuer-Rechner 2027","item":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/"}]},{"@context":"https://schema.org","@type":"WebApplication","name":"Griechenland Kaufnebenkosten, 7 % Rentnersteuer & Visa-Rechner (2027)","url":"https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie hoch ist die Grunderwerbsteuer in Griechenland 2027 für EU- und Schweizer Käufer?","acceptedAnswer":{"@type":"Answer","text":"Für in der EU oder im EWR steuerlich ansässige Käufer (z. B. Deutschland, Österreich) bleibt die Grunderwerbsteuer bei 3,09 %. Da die Schweiz und das Vereinigte Königreich nicht Teil von EU/EWR sind, können dort steuerlich ansässige Privatkäufer ab dem 1. Juli 2027 nach Gesetz 5355/2026 einem Satz von 15,45 % unterliegen, sofern keine Ausnahme nach Artikel 42 greift."}},{"@type":"Question","name":"Lohnt sich die 7 % Rentnersteuer in Griechenland (Artikel 5B) für alle deutschen Rentner?","acceptedAnswer":{"@type":"Answer","text":"Nicht immer. Bei einer alleinstehenden Person mit niedrigen Einkünften unter etwa 14.100 € pro Jahr kann der reguläre griechische Steuertarif günstiger sein als pauschal 7 %. Zudem bleiben deutsche Beamtenpensionen und Mieteinnahmen aus deutschen Immobilien nach dem DBA in der Regel in Deutschland steuerpflichtig; bei einem Wegzug sollte außerdem § 2 AStG mit einem Steuerberater geprüft werden."}},{"@type":"Question","name":"Gilt beim Neubau in Griechenland 2027 Grunderwerbsteuer oder 24 % Mehrwertsteuer?","acceptedAnswer":{"@type":"Answer","text":"Die Aussetzung der 24 %-Neubau-Mehrwertsteuer gilt bis 31. Dezember 2027 nur für Bauträger, die diese Aussetzung ausdrücklich beantragt haben. Ansonsten fallen beim Neubau 24 % Mehrwertsteuer anstelle der Grunderwerbsteuer an."}}]}]</script>
 <script data-goatcounter="https://onthewaytogreece.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<!-- Stay22 Let Me Allez (aid: onthewaytogreece) -->
-<script>
-(function (s, t, a, y, twenty, two) {
-s.Stay22 = s.Stay22 || {};
-s.Stay22.params = { lmaID: '6b38f1bead340f03bb871ac2' };
-twenty = t.createElement(a);
-two = t.getElementsByTagName(a)[0];
-twenty.async = 1;
-twenty.src = y;
-two.parentNode.insertBefore(twenty, two);
-})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
-</script>
 </head>
 <body>
 
 <div class="header-container" id="headerContainer">
-  <div class="bar">
-    <span class="badge-pulse"></span>
-    <span><b>🎉 Neujahrs-Sale 2027 (bis 3. Jan.):</b> 20 % Rabatt auf alle 130 Etsy-Planer &amp; 2027-Tools + ab 9,99 € Amazon.de Taschenbücher!</span>
-  </div>
   <header class="nav" id="mainHeader">
     <div class="wrap">
       <a class="logo-group" href="/">
@@ -113,12 +109,11 @@ two.parentNode.insertBefore(twenty, two);
         <a href="/planners/deutsch/">Deutsche Planer</a>
         <a href="/guides/" class="active">Guides &amp; Rechner</a>
         <a href="/links/">Alle Links</a>
-        <a href="/calculators/greece-property-tax-2027/" hreflang="en">English 🇬🇧</a>
+        <a href="/calculators/greece-property-tax-2027/" hreflang="en">English &#127468;&#127463;</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-navy btn-sm" href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener" data-gc-event="calc-de-nav-etsy">
-          <span>Auf Etsy shoppen</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
+        <a class="btn btn-navy btn-sm" href="/guides/">
+          <span>Alle Gratis Guides</span>
         </a>
         <button class="burger-btn" id="burgerBtn" aria-label="Menü öffnen">
           <span></span><span></span><span></span>
@@ -131,104 +126,128 @@ two.parentNode.insertBefore(twenty, two);
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="/#planners" class="mobile-link">Highlights</a>
   <a href="/planners/deutsch/" class="mobile-link">Deutsche Reiseplaner</a>
-  <a href="/guides/" class="mobile-link">Gratis Reiseführer</a>
-  <a href="/calculators/greece-property-tax-2027/" class="mobile-link" style="color:var(--terra);font-weight:600">English Calculator 🇬🇧</a>
+  <a href="/guides/" class="mobile-link">Guides &amp; Rechner</a>
+  <a href="/calculators/greece-property-tax-2027/" class="mobile-link" style="color:var(--terra);font-weight:600">English Calculator &#127468;&#127463;</a>
   <a href="/links/" class="mobile-link">Alle Links</a>
-  <a class="btn btn-terra" href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener" style="margin-top:10px">Alle Planer auf Etsy</a>
 </div>
 
-<main class="wrap" style="padding-top:34px;padding-bottom:64px">
-  <div class="crumbs" style="margin-bottom:10px"><a href="/">Startseite</a> / <a href="/guides/">Guides &amp; Rechner</a> / Griechenland Immobilien- &amp; 7 % Rentnersteuer-Rechner (2027)</div>
-  <span class="eyebrow" style="color:var(--terra);font-weight:700">GRATIS 2027 RECHNER · AKTUALISIERT FÜR GESETZ 5355/2026 &amp; ARTIKEL 5B</span>
-  <h1 style="color:var(--navy);margin:8px 0 10px;font-size:clamp(28px,4vw,42px)">Griechenland Hauskauf-Nebenkosten &amp; 7 % Rentnersteuer-Rechner (2027)</h1>
-  <p style="color:#334155;max-width:820px;font-size:16px;line-height:1.6;margin:0 0 14px">Planst du 2027 ein Ferienhaus auf Kreta, dem Peloponnes oder den Kykladen — oder möchtest als Rentner von der <strong>7 % Pauschalsteuer (Artikel 5B)</strong> profitieren? Berechne alle realen Nebenkosten, deine 15-Jahres-Steuerersparnis und den Unterschied zwischen <strong>EU- (3,09 %)</strong> und <strong>Nicht-EU-Käufern (15,45 % ab 1. Juli 2027)</strong>.</p>
-  <p class="aff-disclosure" style="font-size:13.5px;line-height:1.5;color:#5a697f;background:#faf6ef;border:1px solid #e7dfd3;border-radius:10px;padding:10px 14px;margin:0 0 22px;max-width:880px"><strong>Transparenz-Hinweis:</strong> Einige Empfehlungen auf dieser Seite enthalten Partner- oder Affiliate-Links. Bei einer Buchung oder Anmeldung erhalten wir ggf. eine kleine Provision &ndash; f&uuml;r dich entstehen <strong>0 &euro; Mehrkosten</strong>. <a href="/privacy.html" style="color:var(--terra)">Datenschutz &amp; Hinweis</a></p>
+<main class="wrap" style="padding-top:30px;padding-bottom:64px">
+  <div class="crumbs" style="margin-bottom:8px"><a href="/">Startseite</a> / <a href="/guides/">Guides &amp; Rechner</a> / Griechenland Immobilien- &amp; 7 % Rentnersteuer-Rechner (2027)</div>
+  <h1 style="color:var(--navy);margin:6px 0 8px;font-size:clamp(26px,3.8vw,40px)">Griechenland Kaufnebenkosten, 7 % Rentnersteuer &amp; Visa-Rechner (2027)</h1>
+  <p style="color:#334155;max-width:840px;font-size:15.5px;line-height:1.6;margin:0">Unverbindlicher Orientierungsrechner für <strong>private Wohnimmobilienkäufe</strong> in Griechenland (Gesetz 5355/2026: 3,09 % EU/EWR vs. 15,45 % Nicht-EU ab 1. Juli 2027, Art. 42-Ausnahmen, Neubau-MwSt. &amp; Notar-Staffel), <strong>7 % Rentnersteuer Break-even (Art. 5B)</strong> inkl. DBA-/&sect; 2 AStG-Hinweisen sowie <strong>FIP-, Digital-Nomad- &amp; Golden-Visa-Regeln</strong>.</p>
+
+  <div class="verified-bar">
+    <span class="v-pill">Zuletzt geprüft: 2. Januar 2027</span>
+    <span class="v-pill">Ohne Werbe-Skripte &middot; Läuft lokal im Browser</span>
+    <span><a href="#sources" style="color:var(--terra);font-weight:700">Gesetze &amp; Quellen &darr;</a> &middot; <a href="#faq" style="color:var(--terra);font-weight:700">FAQ &darr;</a></span>
+  </div>
 
   <div class="calc-shell">
-    <!-- LEFT: LIVE 3-TAB CALCULATOR -->
     <section class="calc-card">
       <div class="calc-tabs" role="tablist">
-        <button id="tabProp" class="calc-tab active" role="tab" aria-selected="true" data-gc-event="calc-de-tab-property">🏠 Kaufnebenkosten</button>
-        <button id="tabRetire" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-de-tab-retire">☀️ 7 % Rentnersteuer</button>
-        <button id="tabVisa" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-de-tab-visa">🛂 Visa &amp; Golden Visa</button>
+        <button id="tabProp" class="calc-tab active" role="tab" aria-selected="true" data-gc-event="calc-de-tab-property">&#127968; Kaufnebenkosten</button>
+        <button id="tabRetire" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-de-tab-retire">&#9728;&#65039; 7 % Rentnersteuer</button>
+        <button id="tabVisa" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-de-tab-visa">&#128706; FIP &amp; Visa (Nicht-EU)</button>
       </div>
 
       <!-- TAB 1 -->
       <div id="panelProp">
         <div class="ctrl-grid">
           <div class="ctrl-box full">
-            <div class="ctrl-head">
-              <span class="ctrl-lbl">Immobilien-Kaufpreis (Steuerbasis*)</span>
-              <span id="priceOut" class="ctrl-num">300.000 &euro;</span>
+            <div class="num-input-row">
+              <div class="num-field">
+                <label for="priceNum">Vereinbarter Kaufpreis (&euro;)</label>
+                <input id="priceNum" type="number" min="30000" max="5000000" step="5000" value="300000">
+              </div>
+              <div class="num-field">
+                <label for="objNum">Staatlicher Einheitswert / Antikeimeniki Axia (&euro;, optional)</label>
+                <input id="objNum" type="number" min="0" max="5000000" step="5000" placeholder="Leer lassen falls &le; Kaufpreis">
+              </div>
             </div>
-            <input id="priceRange" class="calc-range" type="range" min="80000" max="1200000" step="10000" value="300000">
+            <input id="priceRange" class="calc-range" type="range" min="50000" max="1500000" step="10000" value="300000" aria-label="Kaufpreis Schieberegler">
             <div class="check-row">
-              <label><input id="chkLawyer" type="checkbox" checked> Anwalt einrechnen (~1,0 % + 24 % MwSt.)</label>
+              <label><input id="chkLawyer" type="checkbox" checked> Anwalt einrechnen (gesetzlich freiwillig; ~1,0 % + 24 % MwSt.)</label>
               <label><input id="chkAgent" type="checkbox" checked> Makler einrechnen (~2,0 % + 24 % MwSt.)</label>
             </div>
           </div>
 
-          <div class="ctrl-box">
-            <div class="ctrl-head"><span class="ctrl-lbl">Steuerlicher Wohnsitz</span></div>
+          <div class="ctrl-box full">
+            <div class="ctrl-head"><span class="ctrl-lbl">Objektart (Privater Wohnimmobilienkauf)</span></div>
             <div class="seg-row">
-              <button id="btnEu" class="seg-btn active" type="button">🇩🇪🇦🇹 EU / EWR</button>
-              <button id="btnNonEu" class="seg-btn" type="button">🇨🇭🇬🇧 Nicht-EU / EWR</button>
+              <button id="btnResale" class="seg-btn active" type="button">Bestand / Neubau mit MwSt.-Aussetzung (GrESt)</button>
+              <button id="btnVatBuild" class="seg-btn danger" type="button">Neubau mit 24 % Mehrwertsteuer</button>
             </div>
           </div>
 
-          <div class="ctrl-box">
-            <div class="ctrl-head"><span class="ctrl-lbl">Notarvertrag-Datum</span></div>
+          <div class="ctrl-box" id="boxResidency">
+            <div class="ctrl-head"><span class="ctrl-lbl">Steuerliche Ansässigkeit bei Vertrag (nicht Pass!)</span></div>
             <div class="seg-row">
-              <button id="btnBefore" class="seg-btn active" type="button">Vor 1. Juli 2027</button>
-              <button id="btnAfter" class="seg-btn danger" type="button">Ab 1. Juli 2027 ⚠️</button>
+              <button id="btnEu" class="seg-btn active" type="button">In EU / EWR ansässig (DE, AT, GR)</button>
+              <button id="btnNonEu" class="seg-btn" type="button">Außerhalb EU / EWR (z. B. CH, UK, US)</button>
+            </div>
+          </div>
+
+          <div class="ctrl-box" id="boxDate">
+            <div class="ctrl-head"><span class="ctrl-lbl">Datum des notariellen Hauptvertrags</span></div>
+            <div class="seg-row">
+              <button id="btnBefore" class="seg-btn" type="button">Vor 1. Juli 2027</button>
+              <button id="btnAfter" class="seg-btn danger active" type="button">Ab 1. Juli 2027 &#9888;&#65039;</button>
+            </div>
+          </div>
+
+          <div class="ctrl-box full hidden" id="boxExempt">
+            <div class="check-row" style="margin-top:0">
+              <label><input id="chkArt42" type="checkbox"> <span><strong>Mögliche Art.-42-Ausnahme:</strong> Ich bin EU-/EWR- oder griechischer Staatsbürger (oder Art.-42-Kategorie) im Drittland mit Niederlassungsabsicht in Griechenland.</span></label>
             </div>
           </div>
         </div>
 
         <div id="propAlert" class="alert-box safe">
           <div>
-            <div id="propAlertTitle" class="alert-t">🇪🇺 EU / EWR-Käufer: Reguläre 3,09 % Grunderwerbsteuer</div>
-            <div id="propAlertSub" class="alert-s">Steuerinländer aus Deutschland, Österreich &amp; der EU sind von der 15,45 %-Erhöhung ab Juli 2027 ausgenommen!</div>
+            <div id="propAlertTitle" class="alert-t">&#127466;&#127482; In der EU / im EWR steuerlich ansässige Käufer: Regulär 3,09 %</div>
+            <div id="propAlertSub" class="alert-s">Käufer mit steuerlichem Wohnsitz in Deutschland, Österreich, der EU/dem EWR oder bereits in Griechenland bleiben auch ab 1. Juli 2027 bei 3,09 %.</div>
           </div>
           <div id="propAlertRate" class="alert-big">3,09 %</div>
         </div>
 
         <div class="kpi-row">
           <div class="kpi">
-            <div class="kpi-k">Grunderwerbsteuer</div>
+            <div class="kpi-k" id="lblTax">Grunderwerbsteuer</div>
             <div id="outTax" class="kpi-v">9.270 &euro;</div>
             <div id="outTaxPct" class="kpi-s">3,09 % Satz</div>
           </div>
           <div class="kpi">
             <div class="kpi-k">Notar + Grundbuch</div>
-            <div id="outNotary" class="kpi-v">4.950 &euro;</div>
-            <div class="kpi-s">~1,05 % + ~0,60 %</div>
+            <div id="outNotary" class="kpi-v">4.598 &euro;</div>
+            <div class="kpi-s">Staffel + MwSt. &amp; 0,60 %+23 &euro;</div>
           </div>
           <div class="kpi">
             <div class="kpi-k">Anwalt + Makler</div>
             <div id="outProf" class="kpi-v">11.160 &euro;</div>
-            <div id="outProfSub" class="kpi-s">Inkl. 24 % MwSt.</div>
+            <div id="outProfSub" class="kpi-s">Optional &middot; inkl. 24 % MwSt.</div>
           </div>
           <div class="kpi dark">
-            <div class="kpi-k">Nebenkosten gesamt</div>
-            <div id="outTotal" class="kpi-v">25.380 &euro;</div>
-            <div id="outTotalPct" class="kpi-s">8,5 % vom Kaufpreis</div>
+            <div class="kpi-k">Nebenkosten (ca.)</div>
+            <div id="outTotal" class="kpi-v">25.028 &euro;</div>
+            <div id="outTotalPct" class="kpi-s">8,3 % vom Preis</div>
           </div>
         </div>
 
         <div class="bar-meta">
-          <span>Aufteilung der Nebenkosten</span>
-          <span id="outCash">Gesamtkapitalbedarf: 325.380 &euro;</span>
+          <span id="taxBaseNote">Steuerbasis: 300.000 &euro;</span>
+          <span id="outCash">Unverbindlicher Kapitalbedarf: 325.028 &euro;</span>
         </div>
         <div class="bar-track">
-          <div id="segTax" class="bar-seg" style="width:36%;background:#b85d38"></div>
-          <div id="segNot" class="bar-seg" style="width:20%;background:#0c2340"></div>
-          <div id="segProf" class="bar-seg" style="width:44%;background:#2563eb"></div>
+          <div id="segTax" class="bar-seg" style="width:37%;background:#b85d38"></div>
+          <div id="segNot" class="bar-seg" style="width:18%;background:#0c2340"></div>
+          <div id="segProf" class="bar-seg" style="width:45%;background:#2563eb"></div>
         </div>
 
         <ul class="note-list">
-          <li><strong>*Steuerbasis:</strong> Berechnet wird stets der <em>höhere</em> Wert aus Vertragspreis oder staatlichem Einheitswert (<em>Antikeimeniki Axia</em>).</li>
-          <li><strong>Hinweis für Schweizer Käufer:</strong> Die Schweiz gehört nicht zur EU/EWR — prüfe bei Vertragsabschluss ab 1. Juli 2027 unbedingt die Anwendung von Gesetz 5355/2026 mit einem griechischen Fachanwalt.</li>
+          <li><strong>Notar-Staffel &amp; Katasteramt (Ktimatologio):</strong> 0,80 % bis 120.000 &euro; + 0,70 % (120.001–380.000 &euro;) + 0,65 % über 380.000 &euro; + 20 &euro; Grundgebühr + 24 % MwSt.; Grundbuch/Kataster ca. 0,60 % (6&permil;) + 23 &euro;.</li>
+          <li><strong>Schweiz &amp; UK:</strong> Weder die Schweiz noch das Vereinigte Königreich gehören zu EU/EWR &mdash; dort steuerlich ansässige Käufer können ab 1. Juli 2027 den 15,45 %-Satz auslösen, sofern keine Art.-42-Ausnahme greift.</li>
+          <li><strong>Vorverträge &amp; Zeitpunkt:</strong> Entscheidend ist die steuerliche Ansässigkeit bei Entstehung der Steuerschuld. Ein privater oder notarieller Vorvertrag vor Juli 2027 sichert 3,09 % <strong>nicht automatisch</strong> ab.</li>
+          <li><strong>Nicht enthalten (extra einplanen):</strong> Bauingenieur-Prüfung, beglaubigte Übersetzungen &amp; Vollmacht (POA), Bank-/Wechselkursgebühren (z. B. CHF &rarr; EUR) sowie jährliche Grundsteuer (<strong>ENFIA</strong>).</li>
         </ul>
       </div>
 
@@ -236,65 +255,89 @@ two.parentNode.insertBefore(twenty, two);
       <div id="panelRetire" class="hidden">
         <div class="ctrl-grid">
           <div class="ctrl-box full">
-            <div class="ctrl-head">
-              <span class="ctrl-lbl">Jährliche ausländische Rente &amp; Kapitaleinkünfte</span>
-              <span id="penOut" class="ctrl-num">48.000 &euro; / Jahr</span>
-            </div>
-            <input id="penRange" class="calc-range" type="range" min="15000" max="150000" step="1000" value="48000">
+            <div class="ctrl-head"><span class="ctrl-lbl">Herkunftsland / Staatsangehörigkeit</span></div>
+            <select id="retCountry" class="sel-field">
+              <option value="eu">Deutschland / Österreich (DE / AT)</option>
+              <option value="ch">Schweiz (CH)</option>
+              <option value="uk">Vereinigtes Königreich (UK)</option>
+              <option value="us">USA (US-Staatsbürger / Green Card)</option>
+            </select>
           </div>
           <div class="ctrl-box full">
             <div class="ctrl-head">
-              <span class="ctrl-lbl">Aktueller effektiver Steuersatz im Heimatland (DE/AT/CH)</span>
-              <span id="homeRateOut" class="ctrl-num">26 %</span>
+              <span class="ctrl-lbl">Jährliche DBA-begünstigte Auslandsrente (&euro;)</span>
+              <span id="penOut" class="ctrl-num">36.000 &euro; / Jahr</span>
             </div>
-            <input id="homeRateRange" class="calc-range" type="range" min="12" max="45" step="1" value="26">
+            <input id="penRange" class="calc-range" type="range" min="8000" max="150000" step="1000" value="36000">
+          </div>
+          <div class="ctrl-box full">
+            <div class="ctrl-head">
+              <span class="ctrl-lbl">Aktueller effektiver Steuersatz im Heimatland (0 %–45 %)</span>
+              <span id="homeRateOut" class="ctrl-num">20 %</span>
+            </div>
+            <input id="homeRateRange" class="calc-range" type="range" min="0" max="45" step="1" value="20">
           </div>
         </div>
 
-        <div class="alert-box safe">
+        <div id="retAlert" class="alert-box safe">
           <div>
-            <div class="alert-t">☀️ Artikel 5B — 7 % Pauschalsteuer für Rentner (15 Jahre)</div>
-            <div class="alert-s">Gilt für ausländische Renten, Dividenden, Zinsen &amp; ausländische Mieteinnahmen!</div>
+            <div id="retAlertTitle" class="alert-t">&#9728;&#65039; Artikel 5B — Unverbindlicher 7 %-Vergleich (bis 15 Jahre)</div>
+            <div id="retAlertSub" class="alert-s">Wichtig für Deutschland: Beamtenpensionen &amp; deutsche Mieteinnahmen bleiben nach dem DBA in Deutschland steuerpflichtig; vor Wegzug unbedingt &sect; 2 AStG mit einem Steuerberater prüfen!</div>
           </div>
-          <div id="ret15Out" class="alert-big">136.800 &euro; gespart</div>
+          <div id="ret15Out" class="alert-big">70.200 &euro; ca.</div>
         </div>
 
         <div class="kpi-row">
           <div class="kpi">
             <div class="kpi-k">Steuer bisher / J.</div>
-            <div id="retHome" class="kpi-v">12.480 &euro;</div>
-            <div class="kpi-s">Heimatland-Satz</div>
+            <div id="retHome" class="kpi-v">7.200 &euro;</div>
+            <div class="kpi-s">Dein Regler-Satz</div>
           </div>
           <div class="kpi">
             <div class="kpi-k">Griechenland 7 %</div>
-            <div id="retGr" class="kpi-v">3.360 &euro;</div>
+            <div id="retGr" class="kpi-v">2.520 &euro;</div>
             <div class="kpi-s">Pauschal Art. 5B</div>
           </div>
           <div class="kpi">
-            <div class="kpi-k">Ersparnis / Jahr</div>
-            <div id="retYr" class="kpi-v">9.120 &euro;</div>
-            <div class="kpi-s">Jährlicher Vorteil</div>
+            <div class="kpi-k">Regulärer GR-Tarif</div>
+            <div id="retNorm" class="kpi-v">7.600 &euro;</div>
+            <div class="kpi-s">Indikativ progressiv</div>
           </div>
           <div class="kpi dark">
-            <div class="kpi-k">15-Jahres-Vorteil</div>
-            <div id="retTot" class="kpi-v">136.800 &euro;</div>
-            <div class="kpi-s">Bis zu 15 Steuerjahre</div>
+            <div class="kpi-k">15-Jahres-Differenz</div>
+            <div id="retTot" class="kpi-v">70.200 &euro;</div>
+            <div id="retTotSub" class="kpi-s">Vor DBA-Ausnahmen</div>
           </div>
         </div>
 
         <ul class="note-list">
-          <li><strong>Voraussetzungen:</strong> Bezug einer ausländischen Rente + in <strong>5 der letzten 6 Jahre</strong> kein Steuerwohnsitz in Griechenland + DBA/Steuerabkommen mit dem Herkunftsland (DE/AT/CH erfüllt; bei staatlichen Beamtenpensionen DBA-Sonderregeln prüfen!).</li>
-          <li><strong>Wichtige Fristen:</strong> Antrag über KEFODE bis <strong>31. Oktober</strong>; Zahlung der 7 %-Steuer in <strong>einer einzigen Summe bis zum letzten Werktag im Dezember</strong>.</li>
+          <li><strong>Break-even bei ca. 14.100 &euro;/Jahr:</strong> Für Alleinstehende mit niedrigen Renten unter ca. 14.100 &euro;/Jahr kann der reguläre griechische Steuertarif günstiger sein als pauschal 7 %!</li>
+          <li><strong>Deutschland-Sonderregeln:</strong> Deutsche <strong>Beamtenpensionen</strong> und <strong>Mieteinnahmen aus Deutschland</strong> bleiben nach dem DBA grundsätzlich in Deutschland steuerpflichtig. Bei Wegzug aus Deutschland unbedingt die erweiterte beschränkte Steuerpflicht (<strong>&sect; 2 AStG</strong>) durch einen Steuerberater prüfen lassen.</li>
+          <li><strong>Wichtige Art.-5B-Grenzen:</strong> In 5 der letzten 6 Jahre kein Steuerwohnsitz in Griechenland; Zuzug nach dem <strong>2. Juli</strong> verschiebt den Start in der Regel auf das Folgejahr; Ehepartner benötigen jeweils eine eigene Auslandsrente; nicht mit Art. 5A kombinierbar; griechische Einkünfte werden regulär besteuert. Antrag über <strong>KEFODE bis 31. Oktober</strong>, Zahlung als <strong>Einmalbetrag bis Ende Dezember</strong>.</li>
         </ul>
       </div>
 
       <!-- TAB 3 -->
       <div id="panelVisa" class="hidden">
         <div class="ctrl-grid">
+          <div class="ctrl-box full">
+            <div class="ctrl-head"><span class="ctrl-lbl">EU-Bürger vs. Nicht-EU-Bürger (z. B. Schweiz / UK / USA)</span></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;font-size:13.5px;line-height:1.5">
+              <div style="background:#fff;border:1.5px solid #cbd9e6;border-radius:12px;padding:12px 14px">
+                <strong style="color:var(--navy)">1. EU / EWR-Bürger (DE, AT) &amp; Schweiz</strong><br>
+                Bürger aus Deutschland, Österreich und der EU genießen volle Freizügigkeit (kein Visum nötig; Anmeldung ab 90 Tagen vor Ort).
+              </div>
+              <div style="background:#fff;border:1.5px solid #cbd9e6;border-radius:12px;padding:12px 14px">
+                <strong style="color:var(--navy)">2. Nicht-EU-Rentner: FIP-Aufenthaltserlaubnis</strong><br>
+                Für Nicht-EU-Rentner gilt der <strong>Financially Independent Person (FIP)</strong>-Titel (<strong>3.500 &euro;/Mon.</strong> passives Einkommen, keine Erwerbstätigkeit in GR) &mdash; das Digital Nomad Visa gilt nur für Remote-Arbeit!
+              </div>
+            </div>
+          </div>
+
           <div class="ctrl-box">
-            <div class="ctrl-head"><span class="ctrl-lbl">Digital Nomad Visa (für Nicht-EU)</span></div>
-            <div class="check-row" style="margin-top:4px;flex-direction:column;gap:10px">
-              <label><input id="dnSpouse" type="checkbox"> Partner / Ehepartner (+20 %)</label>
+            <div class="ctrl-head"><span class="ctrl-lbl">FIP / Digital Nomad Einkommens-Check (Nicht-EU)</span></div>
+            <div class="check-row" style="margin-top:4px;flex-direction:column;gap:8px">
+              <label><input id="dnSpouse" type="checkbox"> Ehepartner / Partner (+20 %)</label>
               <label>Kinder (+15 % je Kind):
                 <select id="dnKids" style="margin-left:6px;padding:4px 8px;border-radius:6px;border:1px solid #cbd5e1;font-weight:700">
                   <option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
@@ -304,52 +347,49 @@ two.parentNode.insertBefore(twenty, two);
           </div>
           <div class="ctrl-box">
             <div class="ctrl-head"><span class="ctrl-lbl">Mindest-Nettoeinkommen (Nicht-EU)</span></div>
-            <div id="dnIncomeOut" class="ctrl-num" style="font-size:30px;color:var(--terra)">3.500 &euro; / Mon.</div>
-            <div id="dnAnnualOut" style="font-size:13.5px;color:#475569;margin-top:4px">EU-Bürger benötigen kein Visum (Freizügigkeit!)</div>
+            <div id="dnIncomeOut" class="ctrl-num" style="font-size:28px;color:var(--terra)">3.500 &euro; / Mon.</div>
+            <div id="dnAnnualOut" style="font-size:13px;color:#475569;margin-top:4px">Seit 6. Feb. 2026: Digital Nomad Visa zuerst über griech. Konsulat (Typ D)!</div>
           </div>
 
           <div class="ctrl-box full">
-            <div class="ctrl-head"><span class="ctrl-lbl">Golden Visa Schwellenwerte 2027 (für Nicht-EU-Investoren)</span></div>
+            <div class="ctrl-head"><span class="ctrl-lbl">Golden Visa 2027 (Keine Befreiung von der 15,45 %-Steuer!)</span></div>
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
-              <button class="seg-btn active gv-btn" data-gv="800" type="button">800.000 &euro;<br><span style="font-weight:500;font-size:12px">Athen / Inseln &gt;3.100</span></button>
-              <button class="seg-btn gv-btn" data-gv="400" type="button">400.000 &euro;<br><span style="font-weight:500;font-size:12px">Übriges Griechenland</span></button>
-              <button class="seg-btn gv-btn" data-gv="250" type="button">250.000 &euro;<br><span style="font-weight:500;font-size:12px">Umbau / Denkmal</span></button>
+              <button class="seg-btn active gv-btn" data-gv="800" type="button">800.000 &euro;<br><span style="font-weight:500;font-size:11.5px">Attika / Inseln &gt;3.100</span></button>
+              <button class="seg-btn gv-btn" data-gv="400" type="button">400.000 &euro;<br><span style="font-weight:500;font-size:11.5px">Übriges GR</span></button>
+              <button class="seg-btn gv-btn" data-gv="250" type="button">250.000 &euro;<br><span style="font-weight:500;font-size:11.5px">Umbau / Denkmal</span></button>
             </div>
-            <div id="gvDesc" style="margin-top:12px;font-size:14px;line-height:1.5;color:#1e293b;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px">
-              <strong>800.000 &euro; Mindestinvestition:</strong> Gilt in Attika (Athen), Thessaloniki, Mykonos, Santorin sowie allen Inseln über 3.100 Einwohner. Mindestens <strong>120 m&sup2; Einzelobjekt</strong>, keine Kurzzeitvermietung (Airbnb).
-            </div>
+            <div id="gvDesc" style="margin-top:12px;font-size:13.5px;line-height:1.5;color:#1e293b;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px"></div>
           </div>
         </div>
       </div>
 
       <div class="calc-disclaimer">
-        ⚖️ <strong>Unverbindlicher Orientierungsrechner:</strong> Stand Januar 2027 (Gesetz 5355/2026 &amp; Artikel 5B EStG GR). Ersetzt keine individuelle Steuer- oder Rechtsberatung — verbindliche Zahlen bitte mit einem griechischen Steuerberater (<em>Logistis</em>) oder Anwalt abstimmen.
+        &#9878;&#65039; <strong>Unverbindlicher Orientierungsrechner (keine Rechts- oder Steuerberatung):</strong> Stand 2. Januar 2027 (Gesetz 5355/2026, Notar-Rundschreiben SESSE 16/2026, Art. 5B EStG GR). Verbindliche Einzelfallprüfung bitte stets durch einen griechischen Fachanwalt, Notar und deutschen/griechischen Steuerberater.
       </div>
     </section>
 
-    <!-- RIGHT RAIL -->
     <aside class="rail">
       <div class="rail-card">
-        <span class="rail-tag rt-green">Günstige Auslandsüberweisungen</span>
-        <h3 id="wiseHead">Überweist du 300.000 &euro; oder CHF nach Griechenland?</h3>
-        <p>Bei CHF/USD/GBP-Überweisungen verstecken Hausbanken oft 1,5 %–3 % im Wechselkurs. Vergleiche vor Anzahlungen oder Rentenzahlungen echte Mittelkurse.</p>
-        <a class="btn btn-navy btn-sm" href="https://wise.com/" target="_blank" rel="noopener sponsored" data-aff-slot="wise" data-gc-event="calc-de-wise">Live-Kurs bei Wise prüfen ↗</a>
+        <span class="rail-tag rt-green">Wechselkurs-Check (CHF / GBP / USD)</span>
+        <h3 id="wiseHead">Überweist du 300.000 &euro; nach Griechenland?</h3>
+        <p>Bei Fremdwährungen (z. B. CHF &rarr; EUR aus der Schweiz) verstecken Banken oft hohe Kursaufschläge. Vergleiche vor Anzahlungen echte Mittelkurse.</p>
+        <a class="btn btn-navy btn-sm" href="https://wise.com/" target="_blank" rel="noopener" data-gc-event="calc-de-wise">Kurse bei Wise vergleichen &#8599;</a>
+        <div class="info-link-note">Reiner Informationslink (derzeit kein Affiliate-Link).</div>
       </div>
 
-      <div class="rail-card">
-        <span class="rail-tag rt-blue">Langzeit- &amp; Expat-Krankenschutz</span>
-        <h3>Auslandskrankenversicherung für Griechenland</h3>
-        <p>Für längere Probeaufenthalte, Remote-Work oder Überwinterung auf Kreta &amp; dem Peloponnes: flexible internationale Policen direkt online vergleichen.</p>
-        <a class="btn btn-navy btn-sm" href="https://safetywing.com/" target="_blank" rel="noopener sponsored" data-aff-slot="safetywing" data-gc-event="calc-de-safetywing">SafetyWing Tarife ansehen ↗</a>
+      <div class="rail-card hidden" id="cardS1">
+        <span class="rail-tag rt-blue">Krankenversicherung für EU-Rentner</span>
+        <h3>Gesetzliche Rentner: Formular S1 statt Reiseversicherung</h3>
+        <p>Wer eine gesetzliche Rente aus Deutschland oder Österreich bezieht, bleibt bei einem Umzug nach Griechenland in der Regel über das <strong>EU-Formular S1</strong> (Anmeldung bei der griechischen EFKA) abgesichert &mdash; bitte keine bloße Reiseversicherung als Ersatz abschließen.</p>
       </div>
 
       <div class="rail-card featured">
         <span class="rail-tag rt-gold">2027 vor Ort auf Besichtigungstour?</span>
-        <h3>Griechenland kennenlernen wie ein Local</h3>
-        <p>Kombiniere deinen Besichtigungstrip mit unseren kostenlosen Kreta-, Athen- &amp; Fähren-Guides — oder hol dir unsere <strong>126 Google-Maps-Insider-Pins</strong> auf Deutsch.</p>
+        <h3>Kreta, Athen &amp; Inseln kennenlernen</h3>
+        <p>Nutze unsere kostenlosen Local-Guides auf Deutsch für deine Erkundungsreise &mdash; ohne Anmeldung.</p>
         <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a class="btn btn-terra btn-sm" href="https://www.etsy.com/listing/4639494669" target="_blank" rel="noopener" data-gc-event="calc-de-pins">126 Google-Maps-Pins ↗</a>
-          <a class="btn btn-sm" style="background:#fff;color:var(--navy)" href="/guides/">Gratis Guides →</a>
+          <a class="btn btn-terra btn-sm" href="/guides/de/kreta-chania-vs-heraklion-vs-rethymno-2027/">Kreta-Basen Guide &rarr;</a>
+          <a class="btn btn-sm" style="background:#fff;color:var(--navy)" href="/guides/">Alle Gratis Guides &rarr;</a>
         </div>
       </div>
     </aside>
@@ -358,13 +398,38 @@ two.parentNode.insertBefore(twenty, two);
   <section class="prose" style="max-width:960px">
     <h2>Überblick: Grunderwerbsteuer in Griechenland 2027 (Gesetz 5355/2026)</h2>
     <div class="table-scroll"><table class="guide-table">
-      <thead><tr><th>Käufergruppe</th><th>Vertrag vor 1. Juli 2027</th><th>Vertrag ab 1. Juli 2027</th><th>Beispiel bei 300.000 &euro;</th></tr></thead>
+      <thead><tr><th>Käufergruppe (Steuerliche Ansässigkeit bei Vertrag)</th><th>Vor 1. Juli 2027</th><th>Ab 1. Juli 2027</th><th>Beispiel 300.000 &euro;</th></tr></thead>
       <tbody>
-        <tr><td><strong>EU / EWR-Steuerinländer</strong> (Deutschland, Österreich, EU)</td><td><strong>3,09 %</strong></td><td><strong>3,09 %</strong> (unverändert)</td><td>9.270 &euro; Grunderwerbsteuer</td></tr>
-        <tr><td><strong>Nicht-EU / EWR-Steuerinländer</strong> (z. B. USA, UK, Drittstaaten)</td><td><strong>3,09 %</strong></td><td><strong>15,45 %</strong> (5&times; höher)</td><td>9.270 &euro; vorher vs. <strong>46.350 &euro; ab 1. Juli</strong></td></tr>
+        <tr><td><strong>In der EU / im EWR steuerlich ansässige Käufer</strong> (DE, AT, EU)</td><td><strong>3,09 %</strong></td><td><strong>3,09 %</strong> (unverändert)</td><td>9.270 &euro;</td></tr>
+        <tr><td><strong>Außerhalb EU / EWR ansässige Privatkäufer</strong> (z. B. CH, UK, USA — ohne Art. 42)</td><td><strong>3,09 %</strong></td><td><strong>15,45 %</strong> (möglich)</td><td>9.270 &euro; vs. <strong>46.350 &euro;</strong></td></tr>
+        <tr><td><strong>Neubau ohne MwSt.-Aussetzung des Bauträgers</strong></td><td><strong>24 % MwSt.</strong></td><td><strong>24 % MwSt.</strong> (statt GrESt)</td><td>72.000 &euro; MwSt.</td></tr>
       </tbody>
     </table></div>
-    <p>Du planst 2027 eine Erkundungsreise nach Kreta oder Athen? Lies unseren <a href="/guides/de/kreta-chania-vs-heraklion-vs-rethymno-2027/" style="color:var(--terra);font-weight:700">Kreta-Vergleich (Chania vs. Heraklion vs. Rethymno)</a> und den <a href="/guides/de/athen-flughafen-piraeus-zentrum-transfer-2027/" style="color:var(--terra);font-weight:700">Athen Flughafen Transfer-Guide 2027</a>.</p>
+
+    <h2 id="faq">Häufige Fragen (Griechenland Immobilien &amp; 7 % Rentnersteuer 2027)</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>Wie hoch ist die Grunderwerbsteuer in Griechenland 2027 für EU- und Schweizer Käufer?</summary>
+        <p>Für in der EU oder im EWR steuerlich ansässige Käufer (z. B. Deutschland, Österreich) bleibt die Grunderwerbsteuer bei 3,09 %. Da die Schweiz und das Vereinigte Königreich nicht Teil von EU/EWR sind, können dort steuerlich ansässige Privatkäufer ab dem 1. Juli 2027 nach Gesetz 5355/2026 einem Satz von 15,45 % unterliegen, sofern keine Ausnahme nach Artikel 42 greift.</p>
+      </details>
+      <details>
+        <summary>Lohnt sich die 7 % Rentnersteuer in Griechenland (Artikel 5B) für alle deutschen Rentner?</summary>
+        <p>Nicht immer. Bei einer alleinstehenden Person mit niedrigen Einkünften unter etwa 14.100 &euro; pro Jahr kann der reguläre griechische Steuertarif günstiger sein als pauschal 7 %. Zudem bleiben deutsche Beamtenpensionen und Mieteinnahmen aus deutschen Immobilien nach dem DBA in der Regel in Deutschland steuerpflichtig; bei einem Wegzug sollte außerdem &sect; 2 AStG mit einem Steuerberater geprüft werden.</p>
+      </details>
+      <details>
+        <summary>Gilt beim Neubau in Griechenland 2027 Grunderwerbsteuer oder 24 % Mehrwertsteuer?</summary>
+        <p>Die Aussetzung der 24 %-Neubau-Mehrwertsteuer gilt bis 31. Dezember 2027 nur für Bauträger, die diese Aussetzung ausdrücklich beantragt haben. Ansonsten fallen beim Neubau 24 % Mehrwertsteuer anstelle der Grunderwerbsteuer an.</p>
+      </details>
+    </div>
+
+    <div id="sources" class="sources-box">
+      <strong>Gesetzes- &amp; Behördenquellen (Geprüft am 2. Januar 2027):</strong>
+      <ul style="margin:8px 0 0;padding-left:20px">
+        <li>Griechisches Gesetz 5355/2026 &amp; Rundschreiben der Griechischen Notarkammer <a href="https://notarius.gr/uploads/egiklioi2026/Egkiklios_SESSE_16_16-11-2026.pdf" target="_blank" rel="noopener">SESSE 16/2026 (PDF)</a>.</li>
+        <li>Griechische Steuerbehörde (<a href="https://www.aade.gr/" target="_blank" rel="noopener">AADE / myPROPERTY</a>) &mdash; Einheitswerte, Grunderwerbsteuer &amp; KEFODE (Art. 5B).</li>
+        <li>Griechisches EStG (Gesetz 4172/2013), Artikel 5B (7 % Rentnersteuer) sowie Doppelbesteuerungsabkommen (DBA Deutschland–Griechenland &amp; &sect; 2 AStG).</li>
+      </ul>
+    </div>
   </section>
 </main>
 
@@ -378,29 +443,26 @@ two.parentNode.insertBefore(twenty, two);
           </div>
           <span class="logo-text" style="color:#fff">On The Way To Greece</span>
         </div>
-        <p style="font:400 15px/1.6 var(--font-sans);color:#b8c4d6;margin:0">Authentische Griechenland-Reiseführer, Planer &amp; 2027-Rechner direkt aus Athen.</p>
+        <p style="font:400 15px/1.6 var(--font-sans);color:#b8c4d6;margin:0">Griechenland-Guides &amp; 2027-Rechner direkt aus Athen.</p>
       </div>
       <div>
         <h4>Entdecken</h4>
-        <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">Alle Planer auf Etsy</a>
-        <a href="/planners/deutsch/">Deutsche Reiseplaner</a>
         <a href="/guides/">Gratis Reiseführer</a>
+        <a href="/planners/deutsch/">Deutsche Reiseplaner</a>
         <a href="/calculators/greece-property-tax-2027/" hreflang="en">English Calculator</a>
       </div>
       <div>
-        <h4>Hilfe &amp; Rechtliches</h4>
-        <a href="/#faq">Häufige Fragen (FAQ)</a>
+        <h4>Rechtliches &amp; Kontakt</h4>
+        <a href="#faq">Häufige Fragen (FAQ)</a>
         <a href="mailto:info@onthewaytogreece.gr">info@onthewaytogreece.gr</a>
-        <a href="/privacy.html">Datenschutz &amp; Affiliate-Hinweis</a>
+        <a href="/privacy-de.html" hreflang="de">Datenschutz &amp; Transparenz</a>
       </div>
       <div>
         <h4>Folgen</h4>
-        <a href="https://www.instagram.com/onthewaytogreece/" target="_blank" rel="noopener">Instagram @onthewaytogreece</a>
-        <a href="https://www.tiktok.com/@onthewaytogreece" target="_blank" rel="noopener">TikTok @onthewaytogreece</a>
-        <a href="https://www.facebook.com/profile.php?id=61596968443092" target="_blank" rel="noopener">Facebook — On The Way To Greece</a>
-        <a href="https://www.pinterest.com/onthewaytogreece/" target="_blank" rel="noopener">Pinterest @onthewaytogreece</a>
         <a href="https://www.youtube.com/@onthewaytogreece" target="_blank" rel="noopener">YouTube @onthewaytogreece</a>
-        <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">Etsy-Shop Profil</a>
+        <a href="https://www.pinterest.com/onthewaytogreece/" target="_blank" rel="noopener">Pinterest @onthewaytogreece</a>
+        <a href="https://www.instagram.com/onthewaytogreece/" target="_blank" rel="noopener">Instagram @onthewaytogreece</a>
+        <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">Etsy-Shop</a>
       </div>
     </div>
     <div class="fbot">
@@ -412,71 +474,161 @@ two.parentNode.insertBefore(twenty, two);
 
 <script>
 const fmt = n => Math.round(n).toLocaleString('de-DE') + ' \u20AC';
-let st = { price: 300000, nonEu: false, afterJuly: false, lawyer: true, agent: true, pen: 48000, homeRate: 26 };
+let st = { price: 300000, obj: 0, newBuildVat: false, nonEu: false, afterJuly: true, art42: false, lawyer: true, agent: true, pen: 36000, homeRate: 20, country: 'eu' };
+
+function calcNotary(base) {
+  let fee = 20;
+  fee += Math.min(base, 120000) * 0.008;
+  if (base > 120000) fee += Math.min(base - 120000, 260000) * 0.007;
+  if (base > 380000) fee += (base - 380000) * 0.0065;
+  return fee * 1.24;
+}
+
+function calcGreekNormalTax(inc) {
+  let t = 0;
+  t += Math.min(inc, 10000) * 0.09;
+  if (inc > 10000) t += Math.min(inc - 10000, 10000) * 0.22;
+  if (inc > 20000) t += Math.min(inc - 20000, 10000) * 0.28;
+  if (inc > 30000) t += Math.min(inc - 30000, 10000) * 0.36;
+  if (inc > 40000) t += (inc - 40000) * 0.44;
+  const credit = Math.max(0, 777 - Math.max(0, (inc - 12000) / 1000) * 20);
+  return Math.max(0, t - credit);
+}
 
 function calcProp() {
-  const rate = (st.nonEu && st.afterJuly) ? 0.1545 : 0.0309;
-  const tax = st.price * rate;
-  const notaryCad = st.price * (0.0105 + 0.006);
+  const taxBase = Math.max(st.price, st.obj || 0);
+  const notCad = calcNotary(taxBase) + (taxBase * 0.006 + 23);
   const profRate = (st.lawyer ? 0.0124 : 0) + (st.agent ? 0.0248 : 0);
   const prof = st.price * profRate;
-  const total = tax + notaryCad + prof;
-  const extra = st.price * (0.1545 - 0.0309);
 
-  document.getElementById('priceOut').textContent = fmt(st.price);
+  let tax = 0, rateLabel = '', alertCls = 'safe', alertTitle = '', alertSub = '', alertBig = '';
+  if (st.newBuildVat) {
+    tax = taxBase * 0.24;
+    rateLabel = '24,00 % MwSt. (statt GrESt)';
+    alertCls = 'warn';
+    alertTitle = '\u26A0\uFE0F 24 % Neubau-Mehrwertsteuer (ohne Aussetzung)';
+    alertSub = 'Die Aussetzung der 24 %-MwSt. gilt bis 31. Dez. 2027 nur, wenn der Bauträger sie beantragt hat. Andernfalls fallen 24 % MwSt. statt Grunderwerbsteuer an.';
+    alertBig = '24 % MwSt.';
+    document.getElementById('lblTax').textContent = 'Neubau-MwSt.';
+  } else {
+    document.getElementById('lblTax').textContent = 'Grunderwerbsteuer';
+    const extra = taxBase * (0.1545 - 0.0309);
+    if (!st.nonEu) {
+      tax = taxBase * 0.0309;
+      rateLabel = '3,09 % Satz';
+      alertCls = 'safe';
+      alertTitle = '\uD83C\uDDEA\uD83C\uDDFA In der EU / im EWR steuerlich ansässige Käufer: Regulär 3,09 %';
+      alertSub = 'Käufer mit steuerlichem Wohnsitz in Deutschland, Österreich, der EU/dem EWR oder bereits in Griechenland bleiben auch ab 1. Juli 2027 bei 3,09 %.';
+      alertBig = '3,09 %';
+    } else if (!st.afterJuly) {
+      tax = taxBase * 0.0309;
+      rateLabel = '3,09 % Satz';
+      alertCls = 'safe';
+      alertTitle = '\u2705 Hauptvertrag vor 1. Juli 2027: Regulär 3,09 %';
+      alertSub = 'Ein notarieller Hauptvertrag vor dem 1. Juli 2027 vermeidet ca. ' + fmt(extra) + ' Mehrsteuer (Vorverträge allein sichern 3,09 % nicht automatisch).';
+      alertBig = '3,09 %';
+    } else if (st.art42) {
+      tax = taxBase * 0.0309;
+      rateLabel = '3,09 % (Art. 42 möglich)';
+      alertCls = 'amber';
+      alertTitle = '\u2696\uFE0F 3,09 % ggf. über Art.-42-Ausnahme (Reichweite noch ungeklärt)';
+      alertSub = 'Gesetz 5355/2026 schließt Art.-42-Kategorien mit Niederlassungsabsicht aus, doch Details sind rechtlich noch nicht abschließend geklärt. Bitte vorab mit Notar prüfen!';
+      alertBig = '3,09 %*';
+    } else {
+      tax = taxBase * 0.1545;
+      rateLabel = '15,45 % (kann anfallen)';
+      alertCls = 'warn';
+      alertTitle = '\u26A0\uFE0F 15,45 % Grunderwerbsteuer kann anfallen (Gesetz 5355/2026)';
+      alertSub = 'Für steuerlich außerhalb EU/EWR ansässige Privatkäufer (z. B. Schweiz, UK, USA) ohne Art.-42-Ausnahme entstehen ca. ' + fmt(extra) + ' Mehrkosten gegenüber 3,09 %.';
+      alertBig = '15,45 %';
+    }
+  }
+
+  const total = tax + notCad + prof;
   document.getElementById('outTax').textContent = fmt(tax);
-  document.getElementById('outTaxPct').textContent = (rate * 100).toFixed(2).replace('.', ',') + ' % Satz';
-  document.getElementById('outNotary').textContent = fmt(notaryCad);
+  document.getElementById('outTaxPct').textContent = rateLabel;
+  document.getElementById('outNotary').textContent = fmt(notCad);
   document.getElementById('outProf').textContent = fmt(prof);
   document.getElementById('outProfSub').textContent = profRate === 0 ? 'Ausgeblendet' : (profRate * 100).toFixed(2).replace('.', ',') + ' % inkl. MwSt.';
   document.getElementById('outTotal').textContent = fmt(total);
-  document.getElementById('outTotalPct').textContent = ((total / st.price) * 100).toFixed(1).replace('.', ',') + ' % vom Preis';
-  document.getElementById('outCash').textContent = 'Gesamtkapitalbedarf: ' + fmt(st.price + total);
+  document.getElementById('outTotalPct').textContent = ((total / Math.max(1, st.price)) * 100).toFixed(1).replace('.', ',') + ' % vom Preis';
+  document.getElementById('taxBaseNote').textContent = 'Steuerbasis: ' + fmt(taxBase) + (st.obj > st.price ? ' (Einheitswert > Kaufpreis!)' : '');
+  document.getElementById('outCash').textContent = 'Unverbindlicher Kapitalbedarf: ' + fmt(st.price + total);
   document.getElementById('wiseHead').textContent = 'Überweist du ' + fmt(st.price) + ' nach Griechenland?';
 
   const safeTot = Math.max(1, total);
   document.getElementById('segTax').style.width = Math.round(tax / safeTot * 100) + '%';
-  document.getElementById('segNot').style.width = Math.round(notaryCad / safeTot * 100) + '%';
+  document.getElementById('segNot').style.width = Math.round(notCad / safeTot * 100) + '%';
   document.getElementById('segProf').style.width = Math.round(prof / safeTot * 100) + '%';
 
   const box = document.getElementById('propAlert');
-  const t = document.getElementById('propAlertTitle');
-  const s = document.getElementById('propAlertSub');
-  const r = document.getElementById('propAlertRate');
-  if (st.nonEu && st.afterJuly) {
-    box.className = 'alert-box warn';
-    t.textContent = '🚨 Gesetz 5355/2026: 15,45 % Steuer für Nicht-EU-Käufer';
-    s.textContent = 'Ein Vertrag ab 1. Juli 2027 kostet Nicht-EU-Käufer ' + fmt(extra) + ' mehr Grunderwerbsteuer!';
-    r.textContent = '15,45 %';
-  } else if (!st.nonEu) {
-    box.className = 'alert-box safe';
-    t.textContent = '🇪🇺 EU / EWR-Käufer: Reguläre 3,09 % Grunderwerbsteuer';
-    s.textContent = 'Steuerinländer aus Deutschland, Österreich & der EU sind von der 15,45 %-Erhöhung ausgenommen!';
-    r.textContent = '3,09 %';
-  } else {
-    box.className = 'alert-box safe';
-    t.textContent = '✅ Noch 3,09 % Grunderwerbsteuer bis 30. Juni 2027';
-    s.textContent = 'Vertragsabschluss vor dem 1. Juli 2027 spart Nicht-EU-Käufern ' + fmt(extra) + '!';
-    r.textContent = '3,09 %';
-  }
+  box.className = 'alert-box ' + alertCls;
+  document.getElementById('propAlertTitle').textContent = alertTitle;
+  document.getElementById('propAlertSub').textContent = alertSub;
+  document.getElementById('propAlertRate').textContent = alertBig;
+
+  document.getElementById('btnResale').classList.toggle('active', !st.newBuildVat);
+  document.getElementById('btnVatBuild').classList.toggle('active', st.newBuildVat);
   document.getElementById('btnNonEu').classList.toggle('active', st.nonEu);
   document.getElementById('btnEu').classList.toggle('active', !st.nonEu);
   document.getElementById('btnBefore').classList.toggle('active', !st.afterJuly);
   document.getElementById('btnAfter').classList.toggle('active', st.afterJuly);
+  document.getElementById('boxResidency').classList.toggle('hidden', st.newBuildVat);
+  document.getElementById('boxDate').classList.toggle('hidden', st.newBuildVat);
+  document.getElementById('boxExempt').classList.toggle('hidden', st.newBuildVat || !st.nonEu || !st.afterJuly);
 }
 
 function calcRetire() {
-  const h = st.pen * (st.homeRate / 100);
-  const g = st.pen * 0.07;
-  const yr = Math.max(0, h - g);
-  const tot = yr * 15;
+  const homeTax = st.pen * (st.homeRate / 100);
+  const gr7 = st.pen * 0.07;
+  const grNorm = calcGreekNormalTax(st.pen);
+  const diffYr = homeTax - gr7;
+  const diff15 = diffYr * 15;
+
   document.getElementById('penOut').textContent = fmt(st.pen) + ' / Jahr';
   document.getElementById('homeRateOut').textContent = st.homeRate + ' %';
-  document.getElementById('retHome').textContent = fmt(h);
-  document.getElementById('retGr').textContent = fmt(g);
-  document.getElementById('retYr').textContent = fmt(yr);
-  document.getElementById('retTot').textContent = fmt(tot);
-  document.getElementById('ret15Out').textContent = fmt(tot) + ' gespart';
+  document.getElementById('retHome').textContent = fmt(homeTax);
+  document.getElementById('retGr').textContent = fmt(gr7);
+  document.getElementById('retNorm').textContent = fmt(grNorm);
+
+  const box = document.getElementById('retAlert');
+  const t = document.getElementById('retAlertTitle');
+  const s = document.getElementById('retAlertSub');
+  const big = document.getElementById('ret15Out');
+  const tot = document.getElementById('retTot');
+  const totSub = document.getElementById('retTotSub');
+
+  if (st.country === 'us') {
+    box.className = 'alert-box warn';
+    t.textContent = '\uD83C\uDDFA\uD83C\uDDF8 US-Staatsbürger: Ersparnis ggf. 0 \u20AC oder negativ!';
+    s.textContent = 'Die USA besteuern das Welteinkommen unabhängig vom Wohnsitz; die 7 % ersetzen die US-Steuer nicht. Vor Antrag unbedingt mit US-/GR-Steuerberater prüfen.';
+    big.textContent = 'CPA prüfen';
+    tot.textContent = 'k. A. (US)';
+    totSub.textContent = 'US-Welteinkommenssteuer gilt';
+  } else if (grNorm < gr7) {
+    box.className = 'alert-box amber';
+    t.textContent = '\u26A0\uFE0F Regulärer griechischer Steuertarif ist hier günstiger als 7 %!';
+    s.textContent = 'Bei ' + fmt(st.pen) + '/Jahr (unter ca. 14.100 \u20AC Break-even) ist der normale griechische Tarif (' + fmt(grNorm) + '/J.) günstiger als 7 % pauschal (' + fmt(gr7) + '/J.).';
+    big.textContent = 'Normaltarif besser';
+    tot.textContent = fmt((grNorm - gr7) * 15);
+    totSub.textContent = '7 % wäre hier teurer';
+  } else if (diffYr <= 0) {
+    box.className = 'alert-box warn';
+    t.textContent = '\u26A0\uFE0F Keine Ersparnis gegenüber deinem aktuellen Steuersatz';
+    s.textContent = 'Deine aktuelle Steuer (' + fmt(homeTax) + '/J.) ist niedriger oder gleich der 7 %-Pauschale (' + fmt(gr7) + '/J.).';
+    big.textContent = fmt(diff15);
+    tot.textContent = fmt(diff15);
+    totSub.textContent = '7 %-Regime teurer als Heimatland';
+  } else {
+    box.className = 'alert-box safe';
+    t.textContent = '\u2600\uFE0F Unverbindlicher Art.-5B-Vorteil (vorbehaltlich DBA)';
+    s.textContent = st.country === 'eu'
+      ? 'Wichtig für DE: Beamtenpensionen & deutsche Mieteinnahmen bleiben nach DBA in Deutschland steuerpflichtig; vor Wegzug unbedingt \u00A7 2 AStG mit einem Steuerberater prüfen!'
+      : 'Gilt nur für DBA-begünstigte Auslandsrenten. Öffentliche Dienstpensionen bleiben meist im Quellenstaat steuerpflichtig.';
+    big.textContent = fmt(diff15) + ' ca.';
+    tot.textContent = fmt(diff15);
+    totSub.textContent = fmt(diffYr) + '/J. vor DBA-Ausnahmen';
+  }
 }
 
 function calcDn() {
@@ -484,13 +636,13 @@ function calcDn() {
   const kids = parseInt(document.getElementById('dnKids').value, 10) * 0.15;
   const mo = 3500 * (1 + sp + kids);
   document.getElementById('dnIncomeOut').textContent = fmt(mo) + ' / Mon.';
-  document.getElementById('dnAnnualOut').textContent = fmt(mo * 12) + ' / Jahr netto (EU-Bürger benötigen kein Visum!)';
+  document.getElementById('dnAnnualOut').textContent = fmt(mo * 12) + ' / Jahr netto (seit 6. Feb. 2026: Typ-D-Visum vorab im Konsulat!)';
 }
 
 const GV_COPY = {
-  '800': '<strong>800.000 &euro; Mindestinvestition:</strong> Gilt in Attika (Athen), Thessaloniki, Mykonos, Santorin sowie allen Inseln über 3.100 Einwohner. Mindestens <strong>120 m&sup2; Einzelobjekt</strong>, keine Kurzzeitvermietung (Airbnb).',
-  '400': '<strong>400.000 &euro; Mindestinvestition:</strong> Gilt im übrigen Griechenland und auf kleineren Inseln (&lt;3.100 Einwohner). Ebenfalls <strong>120 m&sup2; Einzelobjekt</strong> ohne Airbnb-Nutzung.',
-  '250': '<strong>250.000 &euro; Sonderstufe (landesweit):</strong> Gilt ausschließlich für die Umwandlung von Gewerbe- in Wohnraum oder die vollständige Restaurierung denkmalgeschützter Gebäude (keine 120-m&sup2;-Grenze; kein Airbnb).'
+  '800': '<strong>800.000 &euro; Stufe:</strong> Attika (Athen), Thessaloniki, Mykonos, Santorin &amp; Inseln &gt;3.100 Einw. Einzelobjekt &ge; 120 m&sup2;, kein Airbnb. <strong style="color:#991b1b">Achtung Gesetz 5355/2026:</strong> Keine Steuerbefreiung &mdash; ab 1. Juli 2027 fallen bei 800.000 &euro; ggf. <strong>123.600 &euro;</strong> Grunderwerbsteuer statt 24.720 &euro; an!',
+  '400': '<strong>400.000 &euro; Stufe:</strong> Übriges Griechenland &amp; Inseln &lt;3.100 Einw. Einzelobjekt &ge; 120 m&sup2;, kein Airbnb. <strong style="color:#991b1b">Hinweis:</strong> Ab 1. Juli 2027 steigt die Steuer bei 400.000 &euro; für Nicht-EU-Ansässige von 12.360 &euro; auf ggf. <strong>61.800 &euro;</strong>.',
+  '250': '<strong>250.000 &euro; Sonderstufe (landesweit):</strong> Ausschließlich Gewerbe-zu-Wohnraum-Umwandlungen oder vollständige Sanierung denkmalgeschützter Gebäude (keine 120-m&sup2;-Grenze, kein Airbnb).'
 };
 
 function switchTab(id) {
@@ -501,18 +653,27 @@ function switchTab(id) {
     btn.classList.toggle('active', active);
     btn.setAttribute('aria-selected', active ? 'true' : 'false');
   });
+  document.getElementById('cardS1').classList.toggle('hidden', id !== 'Retire');
 }
 
 document.getElementById('tabProp').addEventListener('click', () => switchTab('Prop'));
 document.getElementById('tabRetire').addEventListener('click', () => switchTab('Retire'));
 document.getElementById('tabVisa').addEventListener('click', () => switchTab('Visa'));
-document.getElementById('priceRange').addEventListener('input', e => { st.price = +e.target.value; calcProp(); });
+
+document.getElementById('priceRange').addEventListener('input', e => { st.price = +e.target.value; document.getElementById('priceNum').value = st.price; calcProp(); });
+document.getElementById('priceNum').addEventListener('input', e => { const v = Math.max(0, +e.target.value || 0); st.price = v; if (v >= 50000 && v <= 1500000) document.getElementById('priceRange').value = v; calcProp(); });
+document.getElementById('objNum').addEventListener('input', e => { st.obj = Math.max(0, +e.target.value || 0); calcProp(); });
 document.getElementById('chkLawyer').addEventListener('change', e => { st.lawyer = e.target.checked; calcProp(); });
 document.getElementById('chkAgent').addEventListener('change', e => { st.agent = e.target.checked; calcProp(); });
+document.getElementById('chkArt42').addEventListener('change', e => { st.art42 = e.target.checked; calcProp(); });
+document.getElementById('btnResale').addEventListener('click', () => { st.newBuildVat = false; calcProp(); });
+document.getElementById('btnVatBuild').addEventListener('click', () => { st.newBuildVat = true; calcProp(); });
 document.getElementById('btnNonEu').addEventListener('click', () => { st.nonEu = true; calcProp(); });
 document.getElementById('btnEu').addEventListener('click', () => { st.nonEu = false; calcProp(); });
 document.getElementById('btnBefore').addEventListener('click', () => { st.afterJuly = false; calcProp(); });
 document.getElementById('btnAfter').addEventListener('click', () => { st.afterJuly = true; calcProp(); });
+
+document.getElementById('retCountry').addEventListener('change', e => { st.country = e.target.value; calcRetire(); });
 document.getElementById('penRange').addEventListener('input', e => { st.pen = +e.target.value; calcRetire(); });
 document.getElementById('homeRateRange').addEventListener('input', e => { st.homeRate = +e.target.value; calcRetire(); });
 document.getElementById('dnSpouse').addEventListener('change', calcDn);
@@ -521,11 +682,11 @@ document.querySelectorAll('.gv-btn').forEach(b => b.addEventListener('click', ()
   document.querySelectorAll('.gv-btn').forEach(x => x.classList.toggle('active', x === b));
   document.getElementById('gvDesc').innerHTML = GV_COPY[b.dataset.gv];
 }));
+document.getElementById('gvDesc').innerHTML = GV_COPY['800'];
 
 calcProp(); calcRetire(); calcDn();
 
-const burgerBtn = document.getElementById('burgerBtn');
-const mobileDrawer = document.getElementById('mobileDrawer');
+const burgerBtn = document.getElementById('burgerBtn'), mobileDrawer = document.getElementById('mobileDrawer');
 if (burgerBtn && mobileDrawer) burgerBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
 document.querySelectorAll('[data-gc-event]').forEach(el => {
   el.addEventListener('click', () => {
