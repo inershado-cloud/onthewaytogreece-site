@@ -63,7 +63,7 @@
   function wireMapButtons() {
     var btns = document.querySelectorAll('.stay22-load-map-btn');
     for (var i = 0; i < btns.length; i++) {
-      btns[i].addEventListener('click', acceptAll);
+      btns[i].addEventListener('click', hydrateStay22Maps);
     }
   }
 
