@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greece Property Tax &amp; 7% Retiree Tax Calculator (2027 · Law 5355/2026) | On The Way To Greece</title>
+<meta name="description" content="Free interactive 2027 Greece calculators: Property Closing Costs (3.09% vs 15.45% non-EU hike on July 1, 2027), Article 5B 7% Foreign Pensioner Tax savings, and Digital Nomad &amp; Golden Visa checker.">
+<link rel="canonical" href="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
+<link rel="alternate" hreflang="en" href="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
+<link rel="alternate" hreflang="de" href="https://onthewaytogreece.gr/calculators/de/griechenland-immobilien-steuer-rechner-2027/">
+<link rel="alternate" hreflang="x-default" href="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Greece Property Closing Cost &amp; 7% Retiree Tax Calculator (2027)">
+<meta property="og:description" content="Compare 3.09% vs 15.45% July 2027 property transfer tax (Law 5355/2026), calculate 15-year 7% retiree tax savings, and check Digital Nomad &amp; Golden Visa rules.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://onthewaytogreece.gr/calculators/greece-property-tax-2027/">
+<meta property="og:image" content="https://onthewaytogreece.gr/assets/guides/athens_airport_transfer_2027_en.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261213">
+<style>
+  .calc-shell { display:grid; grid-template-columns:1.55fr 1fr; gap:28px; align-items:start; margin:24px 0 40px; }
+  .calc-shell > * { min-width:0; }
+  .table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; max-width:100%; }
+  @media (max-width: 960px) { .calc-shell { grid-template-columns:1fr; } }
+  .calc-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:20px; padding:26px; box-shadow:0 12px 32px rgba(12,35,64,0.07); }
+  .calc-tabs { display:flex; flex-wrap:wrap; gap:8px; background:#f2ede4; padding:6px; border-radius:14px; margin-bottom:22px; }
+  .calc-tab { flex:1; min-width:140px; border:none; background:transparent; color:#475569; font:700 14.5px 'Jost',sans-serif; padding:11px 14px; border-radius:10px; cursor:pointer; transition:all 0.18s; }
+  .calc-tab.active { background:var(--navy,#0c2340); color:#fff; box-shadow:0 4px 12px rgba(12,35,64,0.2); }
+  .ctrl-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:18px; }
+  @media (max-width: 640px) { .ctrl-grid { grid-template-columns:1fr; } }
+  .ctrl-box { background:#faf7f1; border:1.5px solid #e5ddd0; border-radius:14px; padding:15px 18px; }
+  .ctrl-box.full { grid-column:1 / -1; }
+  .ctrl-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+  .ctrl-lbl { font-size:14px; font-weight:700; color:#334155; }
+  .ctrl-num { font-size:24px; font-weight:800; color:var(--navy,#0c2340); font-variant-numeric:tabular-nums; }
+  .calc-range { width:100%; height:8px; accent-color:var(--terra,#b85d38); cursor:pointer; }
+  .seg-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .seg-btn { border:1.5px solid #d5ccbe; background:#fff; color:#334155; padding:10px 10px; border-radius:10px; font:700 13.5px 'Jost',sans-serif; cursor:pointer; text-align:center; transition:all 0.15s; }
+  .seg-btn.active { background:var(--navy,#0c2340); border-color:var(--navy,#0c2340); color:#fff; }
+  .seg-btn.danger.active { background:#b91c1c; border-color:#b91c1c; color:#fff; }
+  .check-row { display:flex; flex-wrap:wrap; gap:16px; margin-top:8px; font-size:14px; color:#334155; }
+  .check-row label { display:inline-flex; align-items:center; gap:7px; cursor:pointer; font-weight:600; }
+  .alert-box { border-radius:14px; padding:15px 18px; margin-bottom:18px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+  .alert-box.safe { background:#ecfdf5; border:1.5px solid #10b981; color:#065f46; }
+  .alert-box.warn { background:#fef2f2; border:1.5px solid #ef4444; color:#991b1b; }
+  .alert-t { font-size:16px; font-weight:800; }
+  .alert-s { font-size:14px; margin-top:2px; opacity:0.94; }
+  .alert-big { font-size:26px; font-weight:900; font-variant-numeric:tabular-nums; }
+  .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:16px; }
+  @media (max-width: 720px) { .kpi-row { grid-template-columns:repeat(2,1fr); } }
+  .kpi { background:#f8fafc; border:1.5px solid #e2e8f0; border-radius:12px; padding:13px 14px; }
+  .kpi.dark { background:var(--navy,#0c2340); border-color:var(--navy,#0c2340); color:#fff; }
+  .kpi-k { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.6px; opacity:0.78; }
+  .kpi-v { font-size:22px; font-weight:800; margin-top:4px; font-variant-numeric:tabular-nums; }
+  .kpi-s { font-size:12.5px; margin-top:2px; opacity:0.82; }
+  .bar-meta { display:flex; justify-content:space-between; font-size:13.5px; font-weight:700; color:#475569; margin-bottom:7px; flex-wrap:wrap; gap:6px; }
+  .bar-track { height:18px; border-radius:999px; background:#e2e8f0; overflow:hidden; display:flex; margin-bottom:16px; }
+  .bar-seg { height:100%; transition:width 0.35s ease; }
+  .note-list { font-size:14px; color:#334155; padding-left:18px; margin:10px 0 0; line-height:1.55; }
+  .note-list li { margin-bottom:6px; }
+  .calc-disclaimer { margin-top:16px; padding-top:12px; border-top:1px solid #ece5d8; font-size:12.5px; color:#64748b; line-height:1.5; }
+  .rail { display:flex; flex-direction:column; gap:16px; }
+  .rail-card { background:#fff; border:1.5px solid #e4dcd0; border-radius:18px; padding:20px; box-shadow:0 8px 22px rgba(12,35,64,0.06); }
+  .rail-card.featured { background:linear-gradient(135deg,#0f2b4c 0%,#1a4475 100%); color:#fff; border-color:#0f2b4c; }
+  .rail-tag { display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:1px; text-transform:uppercase; padding:4px 10px; border-radius:999px; margin-bottom:8px; }
+  .rt-green { background:#dcfce7; color:#166534; }
+  .rt-blue { background:#dbeafe; color:#1e40af; }
+  .rt-gold { background:#fef3c7; color:#92400e; }
+  .rail-card h3 { font-family:var(--font-serif); font-size:20px; margin:0 0 6px; color:var(--navy,#0c2340); }
+  .rail-card.featured h3 { color:#fff; }
+  .rail-card p { font-size:14px; line-height:1.5; color:#475569; margin:0 0 14px; }
+  .rail-card.featured p { color:#dbe6f5; }
+  .guide-table { width:100%; border-collapse:collapse; margin:18px 0 26px; font-size:15px; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 6px 20px rgba(12,27,51,0.06); }
+  .guide-table th { background:var(--navy); color:#fff; text-align:left; padding:12px 15px; font-weight:600; }
+  .guide-table td { padding:11px 15px; border-bottom:1px solid #e7dfd3; color:#1e293b; }
+  .guide-table tr:last-child td { border-bottom:none; }
+  .hidden { display:none !important; }
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://onthewaytogreece.gr/"},{"@type":"ListItem","position":2,"name":"Travel Guides","item":"https://onthewaytogreece.gr/guides/"},{"@type":"ListItem","position":3,"name":"Greece Property Tax & 7% Retiree Calculator 2027","item":"https://onthewaytogreece.gr/calculators/greece-property-tax-2027/"}]},{"@context":"https://schema.org","@type":"WebApplication","name":"Greece Property Closing Cost & 7% Retiree Tax Calculator (2027)","url":"https://onthewaytogreece.gr/calculators/greece-property-tax-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Greece's property transfer tax rate in 2027 for non-EU buyers?","acceptedAnswer":{"@type":"Answer","text":"For final property purchase contracts signed before July 1, 2027, Greece's standard property transfer tax is 3.09% (3% base plus 3% municipal surcharge). Under Law 5355/2026, individual buyers who are tax residents outside the EU and EEA face an increased effective transfer tax rate of 15.45% (15% base plus municipal surcharge) for contracts signed on or after July 1, 2027. EU/EEA tax residents remain at 3.09%."}},{"@type":"Question","name":"How does Greece's 7% flat foreign pensioner tax (Article 5B) work in 2027?","acceptedAnswer":{"@type":"Answer","text":"Eligible foreign retirees who transfer their tax residence to Greece and have not been Greek tax residents for 5 of the previous 6 years pay a flat 7% tax on all foreign-source income for up to 15 years. Applications are filed via KEFODE by October 31 and the tax is paid in a single lump sum by the last working day of December each year."}},{"@type":"Question","name":"What are the 2027 income and investment thresholds for Greece's Digital Nomad Visa and Golden Visa?","acceptedAnswer":{"@type":"Answer","text":"Greece's Digital Nomad Visa requires €3,500/month net foreign income (+20% for a spouse = €4,200, +15% per dependent child). Greece's Golden Visa real estate tiers are €800,000 in Attica, Thessaloniki, Mykonos, Santorini, and islands over 3,100 population; €400,000 in the rest of Greece (single property, min 120 m², no short-term rentals); and €250,000 nationwide for commercial-to-residential conversions or listed building restorations."}}]}]</script>
+<script data-goatcounter="https://onthewaytogreece.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<div class="header-container" id="headerContainer">
+  <div class="bar">
+    <span class="badge-pulse"></span>
+    <span><b>🎉 New Year 2027 Sale (Ends Jan 3):</b> 20% OFF all 130 Etsy planners &amp; 2027 toolkits + $9.99 Amazon paperbacks!</span>
+  </div>
+  <header class="nav" id="mainHeader">
+    <div class="wrap">
+      <a class="logo-group" href="/">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        </div>
+        <span class="logo-text">On The Way To Greece</span>
+      </a>
+      <nav class="links">
+        <a href="/#planners">Highlights</a>
+        <a href="/planners/">By Region (124+)</a>
+        <a href="/guides/" class="active">Guides &amp; Tools</a>
+        <a href="/links/">Links Hub</a>
+        <a href="/calculators/de/griechenland-immobilien-steuer-rechner-2027/" hreflang="de">Deutsch 🇩🇪</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-navy btn-sm" href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener" data-gc-event="calc-nav-etsy">
+          <span>Shop on Etsy</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17l9.2-9.2M17 17V8H8"/></svg>
+        </a>
+        <button class="burger-btn" id="burgerBtn" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="/#planners" class="mobile-link">Highlights</a>
+  <a href="/planners/" class="mobile-link">All 124+ Planners</a>
+  <a href="/guides/" class="mobile-link">Free Travel Guides</a>
+  <a href="/calculators/de/griechenland-immobilien-steuer-rechner-2027/" class="mobile-link" style="color:var(--terra);font-weight:600">Rechner auf Deutsch 🇩🇪</a>
+  <a href="/links/" class="mobile-link">Links Hub</a>
+  <a class="btn btn-terra" href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener" style="margin-top:10px">Shop All on Etsy</a>
+</div>
+
+<main class="wrap" style="padding-top:34px;padding-bottom:64px">
+  <div class="crumbs" style="margin-bottom:10px"><a href="/">Home</a> / <a href="/guides/">Guides &amp; Tools</a> / Greece Property Tax &amp; 7% Retiree Calculator (2027)</div>
+  <span class="eyebrow" style="color:var(--terra);font-weight:700">FREE 2027 INTERACTIVE CALCULATOR · UPDATED FOR LAW 5355/2026 &amp; ARTICLE 5B</span>
+  <h1 style="color:var(--navy);margin:8px 0 10px;font-size:clamp(28px,4vw,42px)">Greece Property Closing Cost &amp; 7% Retiree Tax Calculator (2027)</h1>
+  <p style="color:#334155;max-width:820px;font-size:16px;line-height:1.6;margin:0 0 14px">Buying a home, retiring under Greece's <strong>7% flat pension tax</strong>, or applying for a <strong>Digital Nomad / Golden Visa</strong> in 2027? Calculate your exact closing costs — including the <strong>July 1, 2027 non-EU transfer tax surge (3.09% &rarr; 15.45%)</strong> — in seconds.</p>
+  <p class="aff-disclosure" style="font-size:13.5px;line-height:1.5;color:#5a697f;background:#faf6ef;border:1px solid #e7dfd3;border-radius:10px;padding:10px 14px;margin:0 0 22px;max-width:880px"><strong>Transparency note:</strong> Some resource links on this page may be partner or affiliate links. If you sign up or book through them, we may earn a small commission at <strong>&euro;0 extra cost to you</strong> &mdash; helping keep our 2027 calculators free. <a href="/privacy.html" style="color:var(--terra)">Disclosure &amp; Privacy</a></p>
+
+  <div class="calc-shell">
+    <!-- LEFT: LIVE 3-TAB CALCULATOR -->
+    <section class="calc-card">
+      <div class="calc-tabs" role="tablist">
+        <button id="tabProp" class="calc-tab active" role="tab" aria-selected="true" data-gc-event="calc-tab-property">🏠 Property Tax (2027)</button>
+        <button id="tabRetire" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-tab-retire">☀️ 7% Retiree Tax</button>
+        <button id="tabVisa" class="calc-tab" role="tab" aria-selected="false" data-gc-event="calc-tab-visa">🛂 Nomad &amp; Golden Visa</button>
+      </div>
+
+      <!-- TAB 1: PROPERTY CLOSING COSTS -->
+      <div id="panelProp">
+        <div class="ctrl-grid">
+          <div class="ctrl-box full">
+            <div class="ctrl-head">
+              <span class="ctrl-lbl">Property Purchase Price (Tax Base*)</span>
+              <span id="priceOut" class="ctrl-num">&euro;300,000</span>
+            </div>
+            <input id="priceRange" class="calc-range" type="range" min="80000" max="1200000" step="10000" value="300000">
+            <div class="check-row">
+              <label><input id="chkLawyer" type="checkbox" checked> Include Lawyer (~1.0% + 24% VAT)</label>
+              <label><input id="chkAgent" type="checkbox" checked> Include Agent (~2.0% + 24% VAT)</label>
+            </div>
+          </div>
+
+          <div class="ctrl-box">
+            <div class="ctrl-head"><span class="ctrl-lbl">Buyer Tax Residency</span></div>
+            <div class="seg-row">
+              <button id="btnNonEu" class="seg-btn active" type="button">🇺🇸🇬🇧 Non-EU / EEA</button>
+              <button id="btnEu" class="seg-btn" type="button">🇪🇺🇩🇪 EU / EEA</button>
+            </div>
+          </div>
+
+          <div class="ctrl-box">
+            <div class="ctrl-head"><span class="ctrl-lbl">Final Deed Signing Date</span></div>
+            <div class="seg-row">
+              <button id="btnBefore" class="seg-btn active" type="button">Before Jul 1, 2027</button>
+              <button id="btnAfter" class="seg-btn danger" type="button">On/After Jul 1, 2027 ⚠️</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="propAlert" class="alert-box safe">
+          <div>
+            <div id="propAlertTitle" class="alert-t">✅ Standard 3.09% Transfer Tax Applies</div>
+            <div id="propAlertSub" class="alert-s">Signing before July 1, 2027 saves &euro;37,080 compared to the 15.45% non-EU rate under Law 5355/2026!</div>
+          </div>
+          <div id="propAlertRate" class="alert-big">3.09%</div>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-k">Transfer Tax (FMA)</div>
+            <div id="outTax" class="kpi-v">&euro;9,270</div>
+            <div id="outTaxPct" class="kpi-s">3.09% rate</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-k">Notary + Cadastre</div>
+            <div id="outNotary" class="kpi-v">&euro;4,950</div>
+            <div class="kpi-s">~1.05% + ~0.60%</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-k">Lawyer + Agent</div>
+            <div id="outProf" class="kpi-v">&euro;11,160</div>
+            <div id="outProfSub" class="kpi-s">Incl. 24% VAT</div>
+          </div>
+          <div class="kpi dark">
+            <div class="kpi-k">Total Closing Costs</div>
+            <div id="outTotal" class="kpi-v">&euro;25,380</div>
+            <div id="outTotalPct" class="kpi-s">8.5% of price</div>
+          </div>
+        </div>
+
+        <div class="bar-meta">
+          <span>Closing Cost Split</span>
+          <span id="outCash">Total Cash Needed: &euro;325,380</span>
+        </div>
+        <div class="bar-track">
+          <div id="segTax" class="bar-seg" style="width:36%;background:#b85d38"></div>
+          <div id="segNot" class="bar-seg" style="width:20%;background:#0c2340"></div>
+          <div id="segProf" class="bar-seg" style="width:44%;background:#2563eb"></div>
+        </div>
+
+        <ul class="note-list">
+          <li><strong>*Tax Base Rule:</strong> Greek transfer tax is assessed on whichever is <em>higher</em>: the contract price or the state's official objective value (<em>antikeimeniki axia</em>).</li>
+          <li><strong>Notary &amp; Ktimatologio:</strong> Statutory notary fees run ~0.7%–1.0% (+24% VAT) on a sliding scale, and Hellenic Cadastre registration is ~0.60%.</li>
+        </ul>
+      </div>
+
+      <!-- TAB 2: 7% FOREIGN RETIREE TAX -->
+      <div id="panelRetire" class="hidden">
+        <div class="ctrl-grid">
+          <div class="ctrl-box full">
+            <div class="ctrl-head">
+              <span class="ctrl-lbl">Annual Foreign Pension &amp; Passive Income</span>
+              <span id="penOut" class="ctrl-num">&euro;48,000 / yr</span>
+            </div>
+            <input id="penRange" class="calc-range" type="range" min="15000" max="150000" step="1000" value="48000">
+          </div>
+          <div class="ctrl-box full">
+            <div class="ctrl-head">
+              <span class="ctrl-lbl">Current Home-Country Effective Tax Rate</span>
+              <span id="homeRateOut" class="ctrl-num">28%</span>
+            </div>
+            <input id="homeRateRange" class="calc-range" type="range" min="12" max="45" step="1" value="28">
+          </div>
+        </div>
+
+        <div class="alert-box safe">
+          <div>
+            <div class="alert-t">☀️ Article 5B — 7% Flat Foreign Pensioner Tax (15 Years)</div>
+            <div class="alert-s">Covers foreign pensions, dividends, interest &amp; foreign rentals with zero Greek employee social security.</div>
+          </div>
+          <div id="ret15Out" class="alert-big">&euro;151,200 Saved</div>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-k">Home Tax / Yr</div>
+            <div id="retHome" class="kpi-v">&euro;13,440</div>
+            <div class="kpi-s">Current estimate</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-k">Greece 7% Tax</div>
+            <div id="retGr" class="kpi-v">&euro;3,360</div>
+            <div class="kpi-s">Flat Art. 5B</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-k">Saved / Year</div>
+            <div id="retYr" class="kpi-v">&euro;10,080</div>
+            <div class="kpi-s">Annual net gain</div>
+          </div>
+          <div class="kpi dark">
+            <div class="kpi-k">15-Year Savings</div>
+            <div id="retTot" class="kpi-v">&euro;151,200</div>
+            <div class="kpi-s">Max 15 tax years</div>
+          </div>
+        </div>
+
+        <ul class="note-list">
+          <li><strong>Eligibility:</strong> Must receive a foreign pension, not have been a Greek tax resident for <strong>5 of the last 6 years</strong>, and relocate from a country with a tax-cooperation agreement with Greece.</li>
+          <li><strong>Critical Deadlines:</strong> File via KEFODE by <strong>October 31</strong>; pay the annual 7% tax in a <strong>single lump sum by the last working day of December</strong> (missing payment voids the regime). Greek-source income is taxed separately.</li>
+        </ul>
+      </div>
+
+      <!-- TAB 3: DIGITAL NOMAD & GOLDEN VISA -->
+      <div id="panelVisa" class="hidden">
+        <div class="ctrl-grid">
+          <div class="ctrl-box">
+            <div class="ctrl-head"><span class="ctrl-lbl">Digital Nomad Visa — Family Size</span></div>
+            <div class="check-row" style="margin-top:4px;flex-direction:column;gap:10px">
+              <label><input id="dnSpouse" type="checkbox"> Include Spouse / Partner (+20%)</label>
+              <label>Dependent Children (+15% each):
+                <select id="dnKids" style="margin-left:6px;padding:4px 8px;border-radius:6px;border:1px solid #cbd5e1;font-weight:700">
+                  <option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="ctrl-box">
+            <div class="ctrl-head"><span class="ctrl-lbl">Required Net Monthly Foreign Income</span></div>
+            <div id="dnIncomeOut" class="ctrl-num" style="font-size:30px;color:var(--terra)">&euro;3,500 / mo</div>
+            <div id="dnAnnualOut" style="font-size:13.5px;color:#475569;margin-top:4px">&euro;42,000 / year net from non-Greek employer/clients</div>
+          </div>
+
+          <div class="ctrl-box full">
+            <div class="ctrl-head"><span class="ctrl-lbl">2027 Golden Visa Real Estate Tiers (Quick Selector)</span></div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+              <button class="seg-btn active gv-btn" data-gv="800" type="button">&euro;800k Tier<br><span style="font-weight:500;font-size:12px">Athens / Islands &gt;3,100</span></button>
+              <button class="seg-btn gv-btn" data-gv="400" type="button">&euro;400k Tier<br><span style="font-weight:500;font-size:12px">Rest of Greece</span></button>
+              <button class="seg-btn gv-btn" data-gv="250" type="button">&euro;250k Tier<br><span style="font-weight:500;font-size:12px">Conversions / Listed</span></button>
+            </div>
+            <div id="gvDesc" style="margin-top:12px;font-size:14px;line-height:1.5;color:#1e293b;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px">
+              <strong>&euro;800,000 Minimum:</strong> Applies across all of Attica (Athens), Thessaloniki, Mykonos, Santorini, and any Greek island with a population over 3,100. Must be a <strong>single property &ge; 120 m&sup2;</strong>. Short-term rentals (Airbnb) are strictly prohibited.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-disclaimer">
+        ⚖️ <strong>Informational Estimate Only:</strong> Figures reflect published Greek Law 5355/2026, Income Tax Code Article 5B, and current residency rules as of January 2027. Double-taxation treaties, first-home exemptions, and notary brackets vary by case — always verify final figures with a licensed Greek lawyer, notary, or certified accountant (<em>logistis</em>).
+      </div>
+    </section>
+
+    <!-- RIGHT: TRUSTED TOOLS & RESOURCES -->
+    <aside class="rail">
+      <div class="rail-card">
+        <span class="rail-tag rt-green">International Transfers</span>
+        <h3 id="wiseHead">Transferring &euro;300,000 to Greece?</h3>
+        <p>Traditional retail banks often hide 1.5%–3% inside exchange-rate markups. Compare transparent mid-market EUR transfer rates before wiring a deposit or monthly pension.</p>
+        <a class="btn btn-navy btn-sm" href="https://wise.com/" target="_blank" rel="noopener sponsored" data-aff-slot="wise" data-gc-event="calc-en-wise">Check Live EUR Rate on Wise ↗</a>
+      </div>
+
+      <div class="rail-card">
+        <span class="rail-tag rt-blue">Expat &amp; Visa Insurance</span>
+        <h3>Visa-Compliant Greece Health Coverage</h3>
+        <p>Applying for Greece's Digital Nomad Visa or spending months scouting property? Compare flexible international medical coverage built for remote workers &amp; expats.</p>
+        <a class="btn btn-navy btn-sm" href="https://safetywing.com/" target="_blank" rel="noopener sponsored" data-aff-slot="safetywing" data-gc-event="calc-en-safetywing">Compare SafetyWing Plans ↗</a>
+      </div>
+
+      <div class="rail-card featured">
+        <span class="rail-tag rt-gold">Scouting Greece in 2027?</span>
+        <h3>Plan Your Scouting Trip Like an Athens Local</h3>
+        <p>Pair these tax calculators with our free Athens Airport, Greek Ferries &amp; Crete Base guides — or grab our <strong>126 Hand-Picked Local Google Maps Pins</strong> for your scouting trip.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <a class="btn btn-terra btn-sm" href="https://www.etsy.com/listing/4639494579" target="_blank" rel="noopener" data-gc-event="calc-en-pins">126 Google Maps Pins ↗</a>
+          <a class="btn btn-sm" style="background:#fff;color:var(--navy)" href="/guides/">Free 2027 Guides →</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- SEO Reference Table -->
+  <section class="prose" style="max-width:960px">
+    <h2>2027 Greece Property Transfer Tax Quick Reference (Law 5355/2026)</h2>
+    <div class="table-scroll"><table class="guide-table">
+      <thead><tr><th>Buyer Category</th><th>Contract Before Jul 1, 2027</th><th>Contract On/After Jul 1, 2027</th><th>Example on &euro;300,000 Home</th></tr></thead>
+      <tbody>
+        <tr><td><strong>EU / EEA Tax Residents</strong> (e.g. Germany, France, Netherlands)</td><td><strong>3.09%</strong></td><td><strong>3.09%</strong> (unchanged)</td><td>&euro;9,270 transfer tax</td></tr>
+        <tr><td><strong>Non-EU / EEA Tax Residents</strong> (e.g. US, UK, Canada, Australia)</td><td><strong>3.09%</strong></td><td><strong>15.45%</strong> (5&times; hike)</td><td>&euro;9,270 before vs. <strong>&euro;46,350 after</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>Planning a property scouting trip to Athens, Crete, or the Cyclades before July 2027? Start with our <a href="/guides/athens-airport-to-piraeus-city-center-2027/" style="color:var(--terra);font-weight:700">Athens Airport Transfer Guide</a> and <a href="/guides/crete-chania-vs-heraklion-vs-rethymno-2027/" style="color:var(--terra);font-weight:700">Crete Base Comparison (Chania vs. Heraklion vs. Rethymno)</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <div class="logo-group" style="margin-bottom:14px">
+          <div class="logo-icon" style="background:#fff;color:var(--navy)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <span class="logo-text" style="color:#fff">On The Way To Greece</span>
+        </div>
+        <p style="font:400 15px/1.6 var(--font-sans);color:#b8c4d6;margin:0">Authentic Greece travel guides, planners &amp; 2027 calculators crafted by an Athens native.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">All Planners on Etsy</a>
+        <a href="/planners/">Browse by Region</a>
+        <a href="/guides/">Free Travel Guides</a>
+        <a href="/calculators/de/griechenland-immobilien-steuer-rechner-2027/" hreflang="de">Steuer-Rechner (Deutsch)</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="/#faq">Frequently Asked Questions</a>
+        <a href="mailto:info@onthewaytogreece.gr">info@onthewaytogreece.gr</a>
+        <a href="/privacy.html">Privacy &amp; Affiliate Disclosure</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://www.instagram.com/onthewaytogreece/" target="_blank" rel="noopener">Instagram @onthewaytogreece</a>
+        <a href="https://www.tiktok.com/@onthewaytogreece" target="_blank" rel="noopener">TikTok @onthewaytogreece</a>
+        <a href="https://www.facebook.com/profile.php?id=61596968443092" target="_blank" rel="noopener">Facebook — On The Way To Greece</a>
+        <a href="https://www.pinterest.com/onthewaytogreece/" target="_blank" rel="noopener">Pinterest @onthewaytogreece</a>
+        <a href="https://www.youtube.com/@onthewaytogreece" target="_blank" rel="noopener">YouTube @onthewaytogreece</a>
+        <a href="https://www.etsy.com/shop/OnTheWayToGreece" target="_blank" rel="noopener">Etsy Shop Profile</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2027 On The Way To Greece · onthewaytogreece.gr · info@onthewaytogreece.gr</span>
+      <span>Athens, Greece</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const fmt = n => '\u20AC' + Math.round(n).toLocaleString('en-US');
+let st = { price: 300000, nonEu: true, afterJuly: false, lawyer: true, agent: true, pen: 48000, homeRate: 28 };
+
+function calcProp() {
+  const rate = (st.nonEu && st.afterJuly) ? 0.1545 : 0.0309;
+  const tax = st.price * rate;
+  const notaryCad = st.price * (0.0105 + 0.006); // ~0.85% notary + 24% VAT + 0.60% cadastre
+  const profRate = (st.lawyer ? 0.0124 : 0) + (st.agent ? 0.0248 : 0);
+  const prof = st.price * profRate;
+  const total = tax + notaryCad + prof;
+  const extra = st.price * (0.1545 - 0.0309);
+
+  document.getElementById('priceOut').textContent = fmt(st.price);
+  document.getElementById('outTax').textContent = fmt(tax);
+  document.getElementById('outTaxPct').textContent = (rate * 100).toFixed(2) + '% rate';
+  document.getElementById('outNotary').textContent = fmt(notaryCad);
+  document.getElementById('outProf').textContent = fmt(prof);
+  document.getElementById('outProfSub').textContent = profRate === 0 ? 'Excluded' : (profRate * 100).toFixed(2) + '% incl. VAT';
+  document.getElementById('outTotal').textContent = fmt(total);
+  document.getElementById('outTotalPct').textContent = ((total / st.price) * 100).toFixed(1) + '% of price';
+  document.getElementById('outCash').textContent = 'Total Cash Needed: ' + fmt(st.price + total);
+  document.getElementById('wiseHead').textContent = 'Transferring ' + fmt(st.price) + ' to Greece?';
+
+  const safeTot = Math.max(1, total);
+  document.getElementById('segTax').style.width = Math.round(tax / safeTot * 100) + '%';
+  document.getElementById('segNot').style.width = Math.round(notaryCad / safeTot * 100) + '%';
+  document.getElementById('segProf').style.width = Math.round(prof / safeTot * 100) + '%';
+
+  const box = document.getElementById('propAlert');
+  const t = document.getElementById('propAlertTitle');
+  const s = document.getElementById('propAlertSub');
+  const r = document.getElementById('propAlertRate');
+  if (st.nonEu && st.afterJuly) {
+    box.className = 'alert-box warn';
+    t.textContent = '🚨 Law 5355/2026: 15.45% Non-EU Transfer Tax Applies';
+    s.textContent = 'Signing on/after July 1, 2027 adds ' + fmt(extra) + ' in extra tax on a ' + fmt(st.price) + ' home!';
+    r.textContent = '15.45%';
+  } else if (!st.nonEu) {
+    box.className = 'alert-box safe';
+    t.textContent = '🇪🇺 EU / EEA Tax Resident — Standard 3.09% Rate Applies';
+    s.textContent = 'EU/EEA residents (e.g. Germany, France, Netherlands) are exempt from the July 2027 non-EU hike.';
+    r.textContent = '3.09%';
+  } else {
+    box.className = 'alert-box safe';
+    t.textContent = '✅ Standard 3.09% Transfer Tax Applies';
+    s.textContent = 'Signing before July 1, 2027 saves ' + fmt(extra) + ' compared to the 15.45% non-EU rate!';
+    r.textContent = '3.09%';
+  }
+  document.getElementById('btnNonEu').classList.toggle('active', st.nonEu);
+  document.getElementById('btnEu').classList.toggle('active', !st.nonEu);
+  document.getElementById('btnBefore').classList.toggle('active', !st.afterJuly);
+  document.getElementById('btnAfter').classList.toggle('active', st.afterJuly);
+}
+
+function calcRetire() {
+  const h = st.pen * (st.homeRate / 100);
+  const g = st.pen * 0.07;
+  const yr = Math.max(0, h - g);
+  const tot = yr * 15;
+  document.getElementById('penOut').textContent = fmt(st.pen) + ' / yr';
+  document.getElementById('homeRateOut').textContent = st.homeRate + '%';
+  document.getElementById('retHome').textContent = fmt(h);
+  document.getElementById('retGr').textContent = fmt(g);
+  document.getElementById('retYr').textContent = fmt(yr);
+  document.getElementById('retTot').textContent = fmt(tot);
+  document.getElementById('ret15Out').textContent = fmt(tot) + ' Saved';
+}
+
+function calcDn() {
+  const sp = document.getElementById('dnSpouse').checked ? 0.20 : 0;
+  const kids = parseInt(document.getElementById('dnKids').value, 10) * 0.15;
+  const mo = 3500 * (1 + sp + kids);
+  document.getElementById('dnIncomeOut').textContent = fmt(mo) + ' / mo';
+  document.getElementById('dnAnnualOut').textContent = fmt(mo * 12) + ' / year net from non-Greek employer/clients';
+}
+
+const GV_COPY = {
+  '800': '<strong>&euro;800,000 Minimum:</strong> Applies across all of Attica (Athens), Thessaloniki, Mykonos, Santorini, and any Greek island with population over 3,100. Must be a <strong>single property &ge; 120 m&sup2;</strong>. Short-term rentals (Airbnb) are strictly prohibited.',
+  '400': '<strong>&euro;400,000 Minimum:</strong> Applies to all other municipalities and smaller islands (population under 3,100) across Greece. Must still be a <strong>single property &ge; 120 m&sup2;</strong> with no short-term rentals permitted.',
+  '250': '<strong>&euro;250,000 Special Tier (Nationwide):</strong> Available across all of Greece strictly for converting commercial/industrial buildings into residential homes, or fully restoring designated historic/listed buildings (no 120 m&sup2; minimum; no short-term rentals).'
+};
+
+function switchTab(id) {
+  ['Prop','Retire','Visa'].forEach(k => {
+    const active = k === id;
+    document.getElementById('panel' + k).classList.toggle('hidden', !active);
+    const btn = document.getElementById('tab' + k);
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', active ? 'true' : 'false');
+  });
+}
+
+document.getElementById('tabProp').addEventListener('click', () => switchTab('Prop'));
+document.getElementById('tabRetire').addEventListener('click', () => switchTab('Retire'));
+document.getElementById('tabVisa').addEventListener('click', () => switchTab('Visa'));
+document.getElementById('priceRange').addEventListener('input', e => { st.price = +e.target.value; calcProp(); });
+document.getElementById('chkLawyer').addEventListener('change', e => { st.lawyer = e.target.checked; calcProp(); });
+document.getElementById('chkAgent').addEventListener('change', e => { st.agent = e.target.checked; calcProp(); });
+document.getElementById('btnNonEu').addEventListener('click', () => { st.nonEu = true; calcProp(); });
+document.getElementById('btnEu').addEventListener('click', () => { st.nonEu = false; calcProp(); });
+document.getElementById('btnBefore').addEventListener('click', () => { st.afterJuly = false; calcProp(); });
+document.getElementById('btnAfter').addEventListener('click', () => { st.afterJuly = true; calcProp(); });
+document.getElementById('penRange').addEventListener('input', e => { st.pen = +e.target.value; calcRetire(); });
+document.getElementById('homeRateRange').addEventListener('input', e => { st.homeRate = +e.target.value; calcRetire(); });
+document.getElementById('dnSpouse').addEventListener('change', calcDn);
+document.getElementById('dnKids').addEventListener('change', calcDn);
+document.querySelectorAll('.gv-btn').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.gv-btn').forEach(x => x.classList.toggle('active', x === b));
+  document.getElementById('gvDesc').innerHTML = GV_COPY[b.dataset.gv];
+}));
+
+calcProp(); calcRetire(); calcDn();
+
+const burgerBtn = document.getElementById('burgerBtn');
+const mobileDrawer = document.getElementById('mobileDrawer');
+if (burgerBtn && mobileDrawer) burgerBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+document.querySelectorAll('[data-gc-event]').forEach(el => {
+  el.addEventListener('click', () => {
+    const ev = el.getAttribute('data-gc-event');
+    if (ev && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: ev, title: ev, event: true });
+  });
+});
+(function(){
+  function syncDrawerTop(){
+    var hc = document.getElementById('headerContainer'), md = document.getElementById('mobileDrawer');
+    if (hc && md) { var h = hc.offsetHeight; md.style.top = h + 'px'; md.style.maxHeight = 'calc(100vh - ' + h + 'px)'; }
+  }
+  window.addEventListener('DOMContentLoaded', syncDrawerTop);
+  window.addEventListener('resize', syncDrawerTop);
+  syncDrawerTop();
+})();
+</script>
+</body>
+</html>
